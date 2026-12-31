@@ -1,0 +1,518 @@
+/* Giao diện tối giản, nhiều khoảng trắng. Màu chính lấy từ biến, antd đọc qua ConfigProvider (main.jsx). */
+:root {
+  --bg: #f5f5f7;
+  --card: #ffffff;
+  --text: #1d1d1f;
+  --muted: #6e6e73;
+  --accent: #0071e3;
+  --radius: 14px;
+  --shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  --line: #e8e8ed;
+  --font: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif;
+  --ease: 180ms ease;
+}
+
+html,
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Thanh điều hướng kính mờ */
+.app-nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: saturate(180%) blur(20px);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
+.app-nav-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.app-brand {
+  font-weight: 600;
+  font-size: 18px;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+.app-nav .ant-menu {
+  flex: 1;
+  min-width: 0;
+  background: transparent;
+  border-bottom: 0;
+  line-height: 54px;
+}
+.app-user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  white-space: nowrap;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* Nội dung căn giữa */
+.app-main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 24px 64px;
+}
+.page-head {
+  margin-bottom: 28px;
+}
+.page-title {
+  margin: 0;
+  font-size: 34px;
+  line-height: 1.15;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--text);
+}
+.page-desc {
+  margin: 8px 0 0;
+  font-size: 17px;
+  color: var(--muted);
+}
+
+/* Thẻ trắng bo góc, bóng nhẹ */
+.ant-card {
+  box-shadow: var(--shadow);
+  border: 0 !important;
+  transition: box-shadow var(--ease);
+}
+.ant-card .ant-card-head {
+  border-bottom-color: var(--line);
+}
+
+/* Bảng: không kẻ dọc, hàng cách bằng đường mảnh */
+.ant-table-wrapper .ant-table-thead > tr > th {
+  font-weight: 500;
+  color: var(--muted);
+  font-size: 13px;
+}
+.ant-table-wrapper .ant-table-thead > tr > th::before {
+  display: none;
+}
+.ant-table-wrapper .ant-table-tbody > tr > td {
+  transition: background var(--ease);
+}
+
+/* Badge trạng thái dạng viên thuốc, màu dịu */
+.ant-tag {
+  border-radius: 999px;
+  border-color: transparent;
+  padding-inline: 10px;
+  font-weight: 500;
+}
+
+/* Nút phụ viền mảnh */
+.ant-btn-default {
+  border-width: 1px;
+  box-shadow: none;
+}
+
+/* Chuyển động ngắn gọn */
+.ant-btn,
+.ant-input,
+.ant-input-affix-wrapper,
+.ant-select-selector,
+.ant-picker {
+  transition: all var(--ease) !important;
+}
+
+/* Màn đăng nhập 2 cột: thương hiệu + form */
+.login-split {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  background: var(--bg);
+}
+.login-brand {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 32px;
+  padding: 48px 56px;
+  color: #f5f5f7;
+  background: radial-gradient(circle at 85% 10%, rgba(41, 151, 255, 0.35), transparent 45%),
+    radial-gradient(circle at 10% 90%, rgba(52, 199, 89, 0.18), transparent 40%), #1d1d1f;
+}
+.login-brand-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.login-logo {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  font-size: 15px;
+  color: #fff;
+  background: linear-gradient(135deg, #2997ff, #0071e3);
+}
+.login-brand-name {
+  font-size: 20px;
+  font-weight: 600;
+}
+.login-brand-title {
+  margin: 0;
+  font-size: 44px;
+  line-height: 1.1;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  max-width: 520px;
+}
+.login-brand-desc {
+  margin: 14px 0 0;
+  font-size: 17px;
+  color: #c7c7cc;
+  max-width: 480px;
+}
+.login-preview {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+  padding: 18px 20px;
+  display: grid;
+  gap: 10px;
+  max-width: 520px;
+  backdrop-filter: blur(8px);
+}
+.login-preview-head {
+  font-size: 13px;
+  color: #aeaeb2;
+}
+.login-preview-row {
+  display: grid;
+  grid-template-columns: 28px 1fr;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.login-preview-track {
+  position: relative;
+  height: 18px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.08);
+}
+.seg {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  border-radius: 5px;
+}
+.seg-ok {
+  background: #34c759;
+}
+.seg-wait {
+  background: #ff9f0a;
+  top: 9px;
+}
+.login-points {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  font-size: 14px;
+  color: #c7c7cc;
+}
+.login-points li::before {
+  content: '';
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #2997ff;
+  margin-right: 8px;
+  vertical-align: middle;
+}
+.login-panel {
+  display: grid;
+  place-items: center;
+  padding: 32px 16px;
+}
+.login-card {
+  width: 100%;
+  max-width: 400px;
+}
+.login-health {
+  margin-top: 16px;
+  font-size: 13px;
+  color: var(--muted);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+@media (max-width: 900px) {
+  .login-split {
+    grid-template-columns: 1fr;
+  }
+  .login-brand {
+    padding: 28px 20px;
+    gap: 20px;
+  }
+  .login-brand-title {
+    font-size: 28px;
+  }
+  .login-preview,
+  .login-points {
+    display: none;
+  }
+}
+
+/* Chấm trạng thái dùng chung */
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex: none;
+  display: inline-block;
+}
+.dot-free {
+  background: #34c759;
+  box-shadow: 0 0 0 3px rgba(52, 199, 89, 0.18);
+}
+.dot-busy {
+  background: #ff3b30;
+  box-shadow: 0 0 0 3px rgba(255, 59, 48, 0.15);
+}
+.dot-closed {
+  background: #aeaeb2;
+}
+.muted {
+  color: var(--muted);
+}
+.small {
+  font-size: 13px;
+}
+.reason-bad {
+  color: #d70015;
+}
+
+/* Dashboard SV, GV */
+.dash {
+  display: grid;
+  gap: 24px;
+}
+.dash-hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+  flex-wrap: wrap;
+  padding: 36px 40px;
+  border-radius: 22px;
+  color: #f5f5f7;
+  background: radial-gradient(circle at 90% 0%, rgba(41, 151, 255, 0.45), transparent 50%), linear-gradient(135deg, #1d1d1f, #2c2c2e);
+  box-shadow: var(--shadow);
+}
+.dash-hero-eyebrow {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #8ec5ff;
+}
+.dash-hero-title {
+  margin: 6px 0 0;
+  font-size: 34px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+.dash-hero-desc {
+  margin: 8px 0 0;
+  font-size: 16px;
+  color: #c7c7cc;
+}
+.dash-hero-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.btn-on-dark.ant-btn {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.25);
+  color: #f5f5f7;
+}
+.btn-on-dark.ant-btn:hover {
+  background: rgba(255, 255, 255, 0.18) !important;
+  color: #fff !important;
+}
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+.stat-card {
+  text-align: left;
+  font: inherit;
+  cursor: pointer;
+  border: 0;
+  border-radius: var(--radius);
+  background: var(--card);
+  box-shadow: var(--shadow);
+  padding: 20px 22px;
+  display: grid;
+  gap: 4px;
+  border-top: 3px solid transparent;
+  transition: transform var(--ease), box-shadow var(--ease);
+}
+.stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+.stat-value {
+  font-size: 34px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--text);
+}
+.stat-label {
+  font-size: 14px;
+  color: var(--muted);
+}
+.stat-orange {
+  border-top-color: #ff9f0a;
+}
+.stat-green {
+  border-top-color: #34c759;
+}
+.stat-blue {
+  border-top-color: var(--accent);
+}
+.stat-red {
+  border-top-color: #ff3b30;
+}
+.dash-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+.dash-side {
+  display: grid;
+  gap: 24px;
+}
+.up-list,
+.room-now,
+.decision-list {
+  display: grid;
+}
+.up-item,
+.room-now-row,
+.decision {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+}
+.up-item:first-child,
+.room-now-row:first-child,
+.decision:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+.decision {
+  align-items: flex-start;
+}
+.date-tile {
+  width: 56px;
+  flex: none;
+  border-radius: 12px;
+  background: #eaf3ff;
+  color: #0055b3;
+  display: grid;
+  justify-items: center;
+  padding: 6px 0;
+  line-height: 1.1;
+}
+.date-tile-dow,
+.date-tile-mon {
+  font-size: 11px;
+  font-weight: 600;
+}
+.date-tile-day {
+  font-size: 22px;
+  font-weight: 700;
+}
+.up-body,
+.room-now-body {
+  flex: 1;
+  min-width: 0;
+}
+.up-title {
+  font-weight: 600;
+}
+.up-sub {
+  font-size: 13px;
+  color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+@media (max-width: 900px) {
+  .stat-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .dash-grid {
+    grid-template-columns: 1fr;
+  }
+  .dash-hero {
+    padding: 24px;
+  }
+  .dash-hero-title {
+    font-size: 26px;
+  }
+}
+
+/* Màn đổi mật khẩu lần đầu */
+.login-wrap {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: var(--bg);
+  padding: 16px;
+}
+.login-title {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+@media (max-width: 640px) {
+  .app-nav-inner {
+    padding: 0 16px;
+    gap: 12px;
+  }
+  .app-user .user-name {
+    display: none;
+  }
+  .app-main {
+    padding: 24px 16px 48px;
+  }
+  .page-title {
+    font-size: 28px;
+  }
+}

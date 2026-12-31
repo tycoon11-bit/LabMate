@@ -1,0 +1,3 @@
+*.bat text eol=crlf
+ai/data/booking-v1/*.json* text eol=lf
+ai/data/booking-v2/*.json* text eol=lf

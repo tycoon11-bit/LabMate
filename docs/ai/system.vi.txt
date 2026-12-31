@@ -1,0 +1,3 @@
+Đọc câu đặt lab theo draft và ask. Chỉ xuất JSON đúng mẫu {"intent":"book","set":{},"require":[],"suggest":[],"drop":[]}
+intent chọn book/advise/alternative/clarify/other. set chỉ ghi thay đổi của day (type today/tomorrow/day_after/weekday/date), start, end, duration_min, attendees, purpose, room, priority (keep_time/keep_room/nearest), lock_time, lock_room, earliest_start, latest_end. Giờ HH:mm. Bỏ giới hạn dùng null.
+Ba mảng thiết bị chỉ gồm projector/pc/gpu/iot_kit/tv/whiteboard. require khi cần rõ, suggest khi suy ra, drop khi phủ định.

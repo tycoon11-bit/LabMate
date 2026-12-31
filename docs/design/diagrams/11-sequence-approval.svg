@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" width="1440" height="900" viewBox="0 0 1440 900"><title id="title">Duyệt đơn trong một giao dịch</title><desc id="desc">Thiết kế V2 dùng trigger để cập nhật các đơn trùng và tạo thông báo. Chỉ báo thành công sau khi COMMIT.</desc><defs><marker id="m2755AF" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10Z" fill="#2755AF"/></marker><marker id="m007866" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10Z" fill="#007866"/></marker><marker id="m6245A5" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10Z" fill="#6245A5"/></marker><marker id="mAC3647" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10Z" fill="#AC3647"/></marker><marker id="m122E48" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10Z" fill="#122E48"/></marker></defs>
+<rect x="0" y="0" width="1440" height="900" rx="0" fill="#F5F8FA" stroke="none" stroke-width="1.5"/>
+<rect x="0" y="0" width="1440" height="8" rx="0" fill="#007866" stroke="none" stroke-width="1.5"/>
+<rect x="44" y="32" width="32" height="32" rx="8" fill="#122E48" stroke="none" stroke-width="1.5"/>
+<rect x="52" y="40" width="5" height="16" rx="2" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<rect x="52" y="52" width="16" height="5" rx="2" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<ellipse cx="65" cy="43" rx="4" ry="4" fill="#37D6B6" stroke="none" stroke-width="0"/>
+<text x="88" y="55.2" text-anchor="start" font-family="Arial, sans-serif" font-size="24" fill="#122E48" font-weight="700">LabMate</text>
+<text x="235" y="53.4" text-anchor="start" font-family="Arial, sans-serif" font-size="16" fill="#007866" font-weight="700">TRÌNH TỰ  •  UC07</text>
+<text x="1394" y="53.4" text-anchor="end" font-family="Arial, sans-serif" font-size="16" fill="#496477" font-weight="700">THIẾT KẾ HỆ THỐNG    /    11</text>
+<text x="44" y="114.6" text-anchor="start" font-family="Arial, sans-serif" font-size="37" fill="#122E48" font-weight="700">Duyệt đơn trong một giao dịch</text>
+<text x="45" y="151.8" text-anchor="start" font-family="Arial, sans-serif" font-size="20" fill="#496477" font-weight="400">Thiết kế V2 dùng trigger để cập nhật các đơn trùng và tạo thông báo. Chỉ báo thành công sau khi COMMIT.</text>
+<polyline points="44,173 1396,173" fill="none" stroke="#CBDAE1" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="44,840 1396,840" fill="none" stroke="#CBDAE1" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="44" y="875.8" text-anchor="start" font-family="Arial, sans-serif" font-size="17" fill="#20435B" font-weight="400">Nét đứt biểu thị phản hồi. Nhánh lỗi kết thúc yêu cầu. Với hai quản lý cùng duyệt, giao dịch sau đọc lại trạng thái đã đổi.</text>
+<text x="1396" y="875.1" text-anchor="end" font-family="Arial, sans-serif" font-size="15" fill="#007866" font-weight="700">LABMATE    /    11</text>
+<rect x="44" y="198" width="258" height="52" rx="9" fill="#2755AF" stroke="none" stroke-width="1.5"/>
+<text x="173" y="230.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#FFFFFF" font-weight="700">Quản lý lab</text>
+<polyline points="173,250 173,818" fill="none" stroke="#CBDAE1" stroke-width="2" stroke-linejoin="round" stroke-dasharray="7 6"/>
+<rect x="402" y="198" width="258" height="52" rx="9" fill="#007866" stroke="none" stroke-width="1.5"/>
+<text x="531" y="230.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#FFFFFF" font-weight="700">API đặt phòng</text>
+<polyline points="531,250 531,818" fill="none" stroke="#CBDAE1" stroke-width="2" stroke-linejoin="round" stroke-dasharray="7 6"/>
+<rect x="772" y="198" width="258" height="52" rx="9" fill="#6245A5" stroke="none" stroke-width="1.5"/>
+<text x="901" y="230.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#FFFFFF" font-weight="700">SQLite · bookings</text>
+<polyline points="901,250 901,818" fill="none" stroke="#CBDAE1" stroke-width="2" stroke-linejoin="round" stroke-dasharray="7 6"/>
+<rect x="1138" y="198" width="258" height="52" rx="9" fill="#122E48" stroke="none" stroke-width="1.5"/>
+<text x="1267" y="230.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#FFFFFF" font-weight="700">Trigger và lịch sử</text>
+<polyline points="1267,250 1267,818" fill="none" stroke="#CBDAE1" stroke-width="2" stroke-linejoin="round" stroke-dasharray="7 6"/>
+<polyline points="173,293 531,293" fill="none" stroke="#2755AF" stroke-width="2" stroke-linejoin="round" marker-end="url(#m2755AF)"/>
+<text x="352" y="283.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#2755AF" font-weight="700">1   Duyệt đơn A</text>
+<polyline points="531,342 901,342" fill="none" stroke="#007866" stroke-width="2" stroke-linejoin="round" marker-end="url(#m007866)"/>
+<text x="716" y="332.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#007866" font-weight="700">2   Kiểm quyền · BEGIN IMMEDIATE</text>
+<polyline points="901,391 531,391" fill="none" stroke="#6245A5" stroke-width="2" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#m6245A5)"/>
+<text x="716" y="381.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#6245A5" font-weight="700">3   Trả đơn, lịch phòng và giờ</text>
+<rect x="44" y="408" width="1352" height="102" rx="9" fill="none" stroke="#AC3647" stroke-width="1.6" stroke-dasharray="7 6"/>
+<rect x="55" y="416" width="110" height="30" rx="15" fill="#FCE8EB" stroke="none" stroke-width="1.5"/>
+<text x="110" y="436.1" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#AC3647" font-weight="700">LỖI</text>
+<polyline points="531,447 901,447" fill="none" stroke="#AC3647" stroke-width="2" stroke-linejoin="round" marker-end="url(#mAC3647)"/>
+<text x="716" y="437.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#AC3647" font-weight="700">4a   Hết giờ hoặc đã xử lý · ROLLBACK</text>
+<polyline points="531,490 173,490" fill="none" stroke="#AC3647" stroke-width="2" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#mAC3647)"/>
+<text x="352" y="480.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#AC3647" font-weight="700">5a   Báo lỗi và tải lại hàng chờ</text>
+<rect x="44" y="525" width="1352" height="295" rx="9" fill="none" stroke="#007866" stroke-width="1.6" stroke-dasharray="7 6"/>
+<rect x="55" y="533" width="110" height="30" rx="15" fill="#DEF3ED" stroke="none" stroke-width="1.5"/>
+<text x="110" y="553.1" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#007866" font-weight="700">HỢP LỆ</text>
+<polyline points="531,567 901,567" fill="none" stroke="#007866" stroke-width="2" stroke-linejoin="round" marker-end="url(#m007866)"/>
+<text x="716" y="557.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#007866" font-weight="700">4b   Đổi A thành APPROVED</text>
+<polyline points="901,614 1267,614" fill="none" stroke="#6245A5" stroke-width="2" stroke-linejoin="round" marker-end="url(#m6245A5)"/>
+<text x="1084" y="604.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#6245A5" font-weight="700">5   Ghi sự kiện và thông báo A</text>
+<polyline points="1267,661 901,661" fill="none" stroke="#122E48" stroke-width="2" stroke-linejoin="round" marker-end="url(#m122E48)"/>
+<text x="1084" y="651.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#122E48" font-weight="700">6   Từ chối đơn trùng, ghi từng sự kiện</text>
+<polyline points="531,708 901,708" fill="none" stroke="#007866" stroke-width="2" stroke-linejoin="round" marker-end="url(#m007866)"/>
+<text x="716" y="698.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#007866" font-weight="700">7   Ghi audit và COMMIT</text>
+<polyline points="901,755 531,755" fill="none" stroke="#6245A5" stroke-width="2" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#m6245A5)"/>
+<text x="716" y="745.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#6245A5" font-weight="700">8   Hoàn tất giao dịch</text>
+<polyline points="531,800 173,800" fill="none" stroke="#007866" stroke-width="2" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#m007866)"/>
+<text x="352" y="790.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#007866" font-weight="700">9   Trả kết quả và làm mới lịch</text>
+</svg>

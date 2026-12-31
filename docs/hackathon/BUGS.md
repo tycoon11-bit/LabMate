@@ -1,0 +1,21 @@
+# BUGS
+
+| ID | Mô tả | Bước tái hiện | Mức độ (chặn demo / quan trọng / nhỏ) | Trạng thái |
+|---|---|---|---|---|
+| B-01 | `start.bat` chỉ seed khi chưa có DB. Dữ liệu tập dượt cũ (VD: lịch P1 ngày mai đã duyệt) còn nguyên, nên bước 1 kịch bản demo có thể bị 409 | Chạy demo 1 lần → tắt → chạy `start.bat` → A đặt lại P1 08-10 ngày mai | quan trọng | Đã sửa |
+| B-02 | Client chỉ xử lý 401 lúc tải trang. Sau khi seed lại (xóa sessions), các trang sẽ hiện lỗi "Vui lòng đăng nhập lại." thay vì tự quay về màn đăng nhập (`client/src/api.js`, `App.jsx`) | Đăng nhập → `npm run seed` → thao tác bất kỳ (khi FR-02+ đã có) | quan trọng | Đã sửa |
+| B-03 | `App.jsx` xóa token khi `/auth/me` lỗi bất kỳ, kể cả mất kết nối/server chưa chạy → phải đăng nhập lại | Đăng nhập → tắt server → F5 → bật server | nhỏ | Đã sửa |
+| B-04 | Body > 20kb: lỗi 413 của express.json bị chuyển thành 500 `INTERNAL_ERROR` thay vì 400 `VALIDATION_ERROR` (`middleware/errors.js`) | POST /api/auth/login với body 30kb | nhỏ | Mở |
+| B-05 | Tài khoản không tồn tại trả lỗi nhanh hơn (bỏ qua scrypt), nên đo thời gian có thể dò ra username. Thông báo lỗi vẫn đúng BR-10 (`services/authService.js`) | Đo thời gian login `khong.co` so với `sv.an` sai mật khẩu | nhỏ | Mở |
+| B-06 | Seed thêm `sv.dung`, `gv.hoa` (dùng cho cặp PENDING P3 và lịch sử) nhưng docs/03 chỉ liệt kê 4 tài khoản → lệch tài liệu, không lệch logic | Đọc `db/seed.js` và docs/03 Bước 5 | nhỏ | Mở |
+| B-07 | BRIEF.md chưa có giờ bắt đầu/kết thúc và trọng số tiêu chí → không báo được thời gian còn lại (quy tắc 8), không đối chiếu được quy tắc 1 | Mở BRIEF.md | quan trọng (quy trình) | Mở |
+| B-08 | Mỗi lần chạy demo sẽ dùng hết dữ liệu (P1 ngày mai đã có lịch, cặp P3 đã xử lý). Lần demo thứ 2 không seed lại thì AC-02.1, AC-03.1, AC-04.2 fail | Chạy kịch bản demo 2 lần liên tiếp không seed | quan trọng | Đã sửa: thêm `reset.bat` (nạp lại dữ liệu, không cần tắt server); `start.bat` luôn seed |
+| B-09 | "Yêu cầu của tôi" hiện nút Hủy cho cả lịch đã qua giờ (VD lịch sử của sv.an), bấm vào thì báo lỗi CANNOT_CANCEL | sv.an → Yêu cầu của tôi → Hủy 1 lịch tháng trước | nhỏ (gây rối khi demo) | Đã sửa: chỉ hiện nút khi chưa tới giờ bắt đầu |
+| B-10 | Menu "Thống kê" của QL mở trang trống "FR-08 đang phát triển" | ql.lan → Thống kê | quan trọng (lộ trang dở khi demo) | Tạm ẩn menu cho tới khi làm FR-08 |
+| B-11 | Cảnh báo deprecated của antd v6 trong console (Alert `message`, Space `direction`, `List`) | Mở DevTools → Console | nhỏ | Đã sửa: dùng `title`, `orientation`, bỏ `List` |
+| B-12 | Thiếu quy tắc giới hạn mỗi người: chưa chặn 1 người giữ 2 phòng trùng giờ, chưa giới hạn số yêu cầu/ngày, thời lượng tối đa còn 4 giờ | sv.an đặt P1 08-10 rồi P2 09-11 → vẫn được | quan trọng | Đã sửa: BR-13, BR-14 (5/ngày), tối đa 3 giờ (spec A-20, A-21) |
+| B-13 | Nút "Gợi ý phòng" không có tác dụng rõ: thiếu sĩ số thì lỗi hiện ở đầu modal, phòng được chọn âm thầm ở ô trên cùng | Mở form đặt → bấm Gợi ý phòng khi chưa nhập sĩ số | quan trọng | Đã sửa: kiểm tra trường ngay tại chỗ, kết quả dạng thẻ bấm chọn, đánh dấu "Đã chọn" |
+| B-14 | "Yêu cầu của tôi" thiếu thông tin quyết định (người duyệt, thời điểm) và không tự cập nhật khi QL duyệt/từ chối | SV mở trang → QL từ chối → SV không thấy gì đổi | quan trọng | Đã sửa: thêm cột Gửi lúc, Quyết định của quản lý + lý do; tự làm mới 10 giây + thông báo khi có quyết định |
+| B-15 | QL từ chối "không gửi được": lý do < 5 ký tự chỉ báo lỗi nhỏ đầu hộp thoại; danh sách cũ khiến yêu cầu đã xử lý vẫn hiện → server báo INVALID_STATUS | QL nhập "ko" → Từ chối | quan trọng | Đã sửa: báo ngay tại ô, nút bị khóa khi < 5 ký tự, lý do chọn nhanh, đóng + tải lại khi yêu cầu đã được xử lý. API từ chối có test và chạy đúng |
+| B-16 | Chờ duyệt không tự cập nhật, không báo yêu cầu mới | SV gửi yêu cầu khi QL đang mở trang | quan trọng | Đã sửa: tự làm mới 5 giây, mới nhất lên đầu, nhãn "Mới", thông báo góc phải trên + âm báo, số lượng trên menu |
+| B-17 | Bảng "Lịch sử yêu cầu" 9 cột + cột ghim phải + cuộn ngang trong khung 1100px → chữ dồn, xuống dòng nhiều; nhãn đếm trong tiêu đề thẻ bị cắt | SV/GV → Yêu cầu của tôi | quan trọng | Đã sửa: gộp còn 5 cột (Phòng · Mục đích, Thời gian, Sĩ số, Trạng thái · Quyết định, Hủy), bỏ cột ghim, bộ lọc theo trạng thái có số đếm |

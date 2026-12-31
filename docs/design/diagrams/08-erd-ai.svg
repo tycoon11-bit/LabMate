@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" width="1440" height="900" viewBox="0 0 1440 900"><title id="title">V2  /  Hội thoại, phiên bản AI và schema</title><desc id="desc">Mỗi lượt ghi nguồn xử lý, ý định và độ trễ. Thiết kế này không lưu câu chat thô, mật khẩu hay nội dung bản nháp.</desc><defs><marker id="m2755AF" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10Z" fill="#2755AF"/></marker><marker id="m6245A5" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10Z" fill="#6245A5"/></marker><marker id="m007866" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10Z" fill="#007866"/></marker></defs>
+<rect x="0" y="0" width="1440" height="900" rx="0" fill="#F5F8FA" stroke="none" stroke-width="1.5"/>
+<rect x="0" y="0" width="1440" height="8" rx="0" fill="#007866" stroke="none" stroke-width="1.5"/>
+<rect x="44" y="32" width="32" height="32" rx="8" fill="#122E48" stroke="none" stroke-width="1.5"/>
+<rect x="52" y="40" width="5" height="16" rx="2" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<rect x="52" y="52" width="16" height="5" rx="2" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<ellipse cx="65" cy="43" rx="4" ry="4" fill="#37D6B6" stroke="none" stroke-width="0"/>
+<text x="88" y="55.2" text-anchor="start" font-family="Arial, sans-serif" font-size="24" fill="#122E48" font-weight="700">LabMate</text>
+<text x="235" y="53.4" text-anchor="start" font-family="Arial, sans-serif" font-size="16" fill="#007866" font-weight="700">DỮ LIỆU  •  THIẾT KẾ ĐÍCH</text>
+<text x="1394" y="53.4" text-anchor="end" font-family="Arial, sans-serif" font-size="16" fill="#496477" font-weight="700">THIẾT KẾ HỆ THỐNG    /    08</text>
+<text x="44" y="114.6" text-anchor="start" font-family="Arial, sans-serif" font-size="37" fill="#122E48" font-weight="700">V2  /  Hội thoại, phiên bản AI và schema</text>
+<text x="45" y="151.8" text-anchor="start" font-family="Arial, sans-serif" font-size="20" fill="#496477" font-weight="400">Mỗi lượt ghi nguồn xử lý, ý định và độ trễ. Thiết kế này không lưu câu chat thô, mật khẩu hay nội dung bản nháp.</text>
+<polyline points="44,173 1396,173" fill="none" stroke="#CBDAE1" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="44,840 1396,840" fill="none" stroke="#CBDAE1" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="44" y="875.8" text-anchor="start" font-family="Arial, sans-serif" font-size="17" fill="#20435B" font-weight="400">PF là khóa chính đồng thời là khóa ngoại. Một lượt có tối đa một phản hồi. Các mũi tên khác biểu thị FK từ con đến cha.</text>
+<text x="1396" y="875.1" text-anchor="end" font-family="Arial, sans-serif" font-size="15" fill="#007866" font-weight="700">LABMATE    /    08</text>
+<rect x="44" y="205" width="347" height="110" rx="10" fill="#FFFFFF" stroke="#CBDAE1" stroke-width="1.5"/>
+<rect x="44" y="205" width="347" height="43" rx="9" fill="#2755AF" stroke="none" stroke-width="1.5"/>
+<rect x="44" y="232" width="347" height="16" rx="0" fill="#2755AF" stroke="none" stroke-width="1.5"/>
+<text x="60" y="233.5" text-anchor="start" font-family="Consolas, monospace" font-size="19" fill="#FFFFFF" font-weight="700">users</text>
+<text x="58" y="270.4" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#007866" font-weight="700">PK</text>
+<text x="98" y="271.4" text-anchor="start" font-family="Consolas, monospace" font-size="16" fill="#122E48" font-weight="400">id</text>
+<rect x="46" y="280" width="343" height="28" rx="0" fill="#F5F8FA" stroke="none" stroke-width="1.5"/>
+<text x="58" y="298.4" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#496477" font-weight="700"></text>
+<text x="98" y="299.4" text-anchor="start" font-family="Consolas, monospace" font-size="16" fill="#122E48" font-weight="400">role</text>
+<rect x="544" y="205" width="350" height="166" rx="10" fill="#FFFFFF" stroke="#CBDAE1" stroke-width="1.5"/>
+<rect x="544" y="205" width="350" height="43" rx="9" fill="#6245A5" stroke="none" stroke-width="1.5"/>
+<rect x="544" y="232" width="350" height="16" rx="0" fill="#6245A5" stroke="none" stroke-width="1.5"/>
+<text x="560" y="233.5" text-anchor="start" font-family="Consolas, monospace" font-size="19" fill="#FFFFFF" font-weight="700">ai_conversations</text>
+<text x="558" y="270.4" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#007866" font-weight="700">PK</text>
+<text x="598" y="271.4" text-anchor="start" font-family="Consolas, monospace" font-size="16" fill="#122E48" font-weight="400">id</text>
+<rect x="546" y="280" width="346" height="28" rx="0" fill="#F5F8FA" stroke="none" stroke-width="1.5"/>
+<text x="558" y="298.4" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#2755AF" font-weight="700">FK</text>
+<text x="598" y="299.4" text-anchor="start" font-family="Consolas, monospace" font-size="16" fill="#122E48" font-weight="400">user_id</text>
+<text x="558" y="326.4" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#496477" font-weight="700"></text>
+<text x="598" y="327.4" text-anchor="start" font-family="Consolas, monospace" font-size="16" fill="#122E48" font-weight="400">created_at</text>
+<rect x="546" y="336" width="346" height="28" rx="0" fill="#F5F8FA" stroke="none" stroke-width="1.5"/>
+<text x="558" y="354.4" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#496477" font-weight="700"></text>
+<text x="598" y="355.4" text-anchor="start" font-family="Consolas, monospace" font-size="16" fill="#122E48" font-weight="400">expires_at</text>
+<polyline points="544,294 391,294" fill="none" stroke="#2755AF" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#m2755AF)"/>
+<rect x="544" y="467" width="350" height="310" rx="10" fill="#FFFFFF" stroke="#CBDAE1" stroke-width="1.5"/>
+<rect x="544" y="467" width="350" height="43" rx="9" fill="#6245A5" stroke="none" stroke-width="1.5"/>
+<rect x="544" y="494" width="350" height="16" rx="0" fill="#6245A5" stroke="none" stroke-width="1.5"/>
+<text x="560" y="495.5" text-anchor="start" font-family="Consolas, monospace" font-size="19" fill="#FFFFFF" font-weight="700">ai_turns</text>
+<text x="558" y="532.4" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#007866" font-weight="700">PK</text>
+<text x="598" y="533.4" text-anchor="start" font-family="Consolas, monospace" font-size="16" fill="#122E48" font-weight="400">id</text>
+<rect x="546" y="544" width="346" height="32" rx="0" fill="#F5F8FA" stroke="none" stroke-width="1.5"/>
+<text x="558" y="564.4" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#2755AF" font-weight="700">FK</text>
+<text x="598" y="565.4" text-anchor="start" font-family="Consolas, monospace" font-size="16" fill="#122E48" font-weight="400">conversation_id</text>
+<text x="558" y="596.4" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#496477" font-weight="700"></text>
+<text x="598" y="597.4" text-anchor="start" font-family="Consolas, monospace" font-size="16" fill="#122E48" font-weight="400">turn_no</text>
+<rect x="546" y="608" width="346" height="32" rx="0" fill="#F5F8FA" stroke="none" stroke-width="1.5"/>
+<text x="558" y="628.4" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#2755AF" font-weight="700">FK?</text>
+<text x="598" y="629.4" text-anchor="start" font-family="Consolas, monospace" font-size="16" fill="#122E48" font-weight="400">model_id</text>
+<text x="558" y="660.4" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#496477" font-weight="700"></text>
+<text x="598" y="661.4" text-anchor="start" font-family="Consolas, monospace" font-size="16" fill="#122E48" font-weight="400">source</text>
+<rect x="546" y="672" width="346" height="32" rx="0" fill="#F5F8FA" stroke="none" stroke-width="1.5"/>
+<text x="558" y="692.4" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#496477" font-weight="700"></text>
+<text x="598" y="693.4" text-anchor="start" font-family="Consolas, monospace" font-size="16" fill="#122E48" font-weight="400">intent</text>
+<text x="558" y="724.4" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#496477" font-weight="700"></text>
+<text x="598" y="725.4" text-anchor="start" font-family="Consolas, monospace" font-size="16" fill="#122E48" font-weight="400">latency_ms</text>
+<rect x="546" y="736" width="346" height="32" rx="0" fill="#F5F8FA" stroke="none" stroke-width="1.5"/>
+<text x="558" y="756.4" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#496477" font-weight="700"></text>
+<text x="598" y="757.4" text-anchor="start" font-family="Consolas, monospace" font-size="16" fill="#122E48" font-weight="400">created_at</text>
+<polyline points="544,560 481,560 481,422 719,422 719,371" fill="none" stroke="#6245A5" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#m6245A5)"/>
+<rect x="44" y="440" width="347" height="250" rx="10" fill="#FFFFFF" stroke="#CBDAE1" stroke-width="1.5"/>
+<rect x="44" y="440" width="347" height="43" rx="9" fill="#007866" stroke="none" stroke-width="1.5"/>
+<rect x="44" y="467" width="347" height="16" rx="0" fill="#007866" stroke="none" stroke-width="1.5"/>
+<text x="60" y="468.5" text-anchor="start" font-family="Consolas, monospace" font-size="19" fill="#FFFFFF" font-weight="700">ai_model_versions</text>
+<text x="58" y="505.4" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#007866" font-weight="700">PK</text>
+<text x="98" y="506.4" text-anchor="start" font-family="Consolas, monospace" font-size="16" fill="#122E48" font-weight="400">id</text>
+<rect x="46" y="515" width="343" height="28" rx="0" fill="#F5F8FA" stroke="none" stroke-width="1.5"/>
+<text x="58" y="533.4" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#496477" font-weight="700">U</text>
+<text x="98" y="534.4" text-anchor="start" font-family="Consolas, monospace" font-size="16" fill="#122E48" font-weight="400">version</text>
+<text x="58" y="561.4" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#496477" font-weight="700"></text>
+<text x="98" y="562.4" text-anchor="start" font-family="Consolas, monospace" font-size="16" fill="#122E48" font-weight="400">base_revision</text>
+<rect x="46" y="571" width="343" height="28" rx="0" fill="#F5F8FA" stroke="none" stroke-width="1.5"/>
+<text x="58" y="589.4" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#496477" font-weight="700"></text>
+<text x="98" y="590.4" text-anchor="start" font-family="Consolas, monospace" font-size="16" fill="#122E48" font-weight="400">adapter_sha256</text>
+<text x="58" y="617.4" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#496477" font-weight="700"></text>
+<text x="98" y="618.4" text-anchor="start" font-family="Consolas, monospace" font-size="16" fill="#122E48" font-weight="400">manifest_sha256</text>
+<rect x="46" y="627" width="343" height="28" rx="0" fill="#F5F8FA" stroke="none" stroke-width="1.5"/>
+<text x="58" y="645.4" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#496477" font-weight="700"></text>
+<text x="98" y="646.4" text-anchor="start" font-family="Consolas, monospace" font-size="16" fill="#122E48" font-weight="400">status</text>
+<text x="58" y="673.4" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#496477" font-weight="700"></text>
+<text x="98" y="674.4" text-anchor="start" font-family="Consolas, monospace" font-size="16" fill="#122E48" font-weight="400">created_at</text>
+<polyline points="544,624 391,624" fill="none" stroke="#007866" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#m007866)"/>
+<rect x="1046" y="467" width="350" height="138" rx="10" fill="#FFFFFF" stroke="#CBDAE1" stroke-width="1.5"/>
+<rect x="1046" y="467" width="350" height="43" rx="9" fill="#6245A5" stroke="none" stroke-width="1.5"/>
+<rect x="1046" y="494" width="350" height="16" rx="0" fill="#6245A5" stroke="none" stroke-width="1.5"/>
+<text x="1062" y="495.5" text-anchor="start" font-family="Consolas, monospace" font-size="19" fill="#FFFFFF" font-weight="700">ai_feedback</text>
+<text x="1060" y="532.4" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#2755AF" font-weight="700">PF</text>
+<text x="1100" y="533.4" text-anchor="start" font-family="Consolas, monospace" font-size="16" fill="#122E48" font-weight="400">turn_id</text>
+<rect x="1048" y="542" width="346" height="28" rx="0" fill="#F5F8FA" stroke="none" stroke-width="1.5"/>
+<text x="1060" y="560.4" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#496477" font-weight="700"></text>
+<text x="1100" y="561.4" text-anchor="start" font-family="Consolas, monospace" font-size="16" fill="#122E48" font-weight="400">helpful</text>
+<text x="1060" y="588.4" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#496477" font-weight="700"></text>
+<text x="1100" y="589.4" text-anchor="start" font-family="Consolas, monospace" font-size="16" fill="#122E48" font-weight="400">created_at</text>
+<polyline points="1046,528 894,528" fill="none" stroke="#6245A5" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#m6245A5)"/>
+<rect x="939.8" y="516" width="62.4" height="24" rx="4" fill="#F5F8FA" stroke="none" stroke-width="1.5"/>
+<text x="971" y="533.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#6245A5" font-weight="700">0..1</text>
+<rect x="1046" y="205" width="350" height="110" rx="10" fill="#FFFFFF" stroke="#CBDAE1" stroke-width="1.5"/>
+<rect x="1046" y="205" width="350" height="43" rx="9" fill="#122E48" stroke="none" stroke-width="1.5"/>
+<rect x="1046" y="232" width="350" height="16" rx="0" fill="#122E48" stroke="none" stroke-width="1.5"/>
+<text x="1062" y="233.5" text-anchor="start" font-family="Consolas, monospace" font-size="19" fill="#FFFFFF" font-weight="700">schema_migrations</text>
+<text x="1060" y="270.4" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#007866" font-weight="700">PK</text>
+<text x="1100" y="271.4" text-anchor="start" font-family="Consolas, monospace" font-size="16" fill="#122E48" font-weight="400">version</text>
+<rect x="1048" y="280" width="346" height="28" rx="0" fill="#F5F8FA" stroke="none" stroke-width="1.5"/>
+<text x="1060" y="298.4" text-anchor="start" font-family="Arial, sans-serif" font-size="13" fill="#496477" font-weight="700"></text>
+<text x="1100" y="299.4" text-anchor="start" font-family="Consolas, monospace" font-size="16" fill="#122E48" font-weight="400">applied_at</text>
+<rect x="1046" y="337" width="350" height="95" rx="12" fill="#E2EBF0" stroke="none" stroke-width="1.5"/>
+<text x="1064" y="368.1" text-anchor="start" font-family="Arial, sans-serif" font-size="18" fill="#122E48" font-weight="700">Phiên bản cấu trúc</text>
+<text x="1064" y="395.4" text-anchor="start" font-family="Arial, sans-serif" font-size="16" fill="#20435B" font-weight="400">Bảng độc lập ghi lần tạo schema và</text>
+<text x="1064" y="417.4" text-anchor="start" font-family="Arial, sans-serif" font-size="16" fill="#20435B" font-weight="400">lần kích hoạt các quy tắc dữ liệu.</text>
+<rect x="1046" y="669" width="350" height="95" rx="12" fill="#F0EAFC" stroke="none" stroke-width="1.5"/>
+<text x="1064" y="700.1" text-anchor="start" font-family="Arial, sans-serif" font-size="18" fill="#6245A5" font-weight="700">Dọn dữ liệu theo hạn</text>
+<text x="1064" y="727.4" text-anchor="start" font-family="Arial, sans-serif" font-size="16" fill="#20435B" font-weight="400">Tác vụ xóa hội thoại đã hết hạn sẽ</text>
+<text x="1064" y="749.4" text-anchor="start" font-family="Arial, sans-serif" font-size="16" fill="#20435B" font-weight="400">xóa theo các lượt và phản hồi.</text>
+<rect x="44" y="716" width="347" height="95" rx="12" fill="#DEF3ED" stroke="none" stroke-width="1.5"/>
+<text x="62" y="747.1" text-anchor="start" font-family="Arial, sans-serif" font-size="18" fill="#007866" font-weight="700">Một model đang dùng</text>
+<text x="62" y="774.4" text-anchor="start" font-family="Arial, sans-serif" font-size="16" fill="#20435B" font-weight="400">Chỉ một bản có thể ở trạng thái</text>
+<text x="62" y="796.4" text-anchor="start" font-family="Arial, sans-serif" font-size="16" fill="#20435B" font-weight="400">ACTIVE. Cho phép tắt hoàn toàn.</text>
+</svg>

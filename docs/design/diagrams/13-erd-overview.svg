@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" width="1440" height="900" viewBox="0 0 1440 900"><title id="title">V2  /  Toàn cảnh 20 bảng dữ liệu</title><desc id="desc">Đọc mũi tên từ bảng chứa khóa ngoại đến bảng được tham chiếu. Mỗi bảng xuất hiện một lần trong sơ đồ này.</desc><defs><marker id="m007866" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10Z" fill="#007866"/></marker><marker id="m6245A5" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10Z" fill="#6245A5"/></marker><marker id="mA14C16" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10Z" fill="#A14C16"/></marker><marker id="m2755AF" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10Z" fill="#2755AF"/></marker></defs>
+<rect x="0" y="0" width="1440" height="900" rx="0" fill="#F5F8FA" stroke="none" stroke-width="1.5"/>
+<rect x="0" y="0" width="1440" height="8" rx="0" fill="#007866" stroke="none" stroke-width="1.5"/>
+<rect x="44" y="32" width="32" height="32" rx="8" fill="#122E48" stroke="none" stroke-width="1.5"/>
+<rect x="52" y="40" width="5" height="16" rx="2" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<rect x="52" y="52" width="16" height="5" rx="2" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<ellipse cx="65" cy="43" rx="4" ry="4" fill="#37D6B6" stroke="none" stroke-width="0"/>
+<text x="88" y="55.2" text-anchor="start" font-family="Arial, sans-serif" font-size="24" fill="#122E48" font-weight="700">LabMate</text>
+<text x="235" y="53.4" text-anchor="start" font-family="Arial, sans-serif" font-size="16" fill="#007866" font-weight="700">PHỤ LỤC  •  BẢN ĐỒ QUAN HỆ</text>
+<text x="1394" y="53.4" text-anchor="end" font-family="Arial, sans-serif" font-size="16" fill="#496477" font-weight="700">THIẾT KẾ HỆ THỐNG    /    13</text>
+<text x="44" y="114.6" text-anchor="start" font-family="Arial, sans-serif" font-size="37" fill="#122E48" font-weight="700">V2  /  Toàn cảnh 20 bảng dữ liệu</text>
+<text x="45" y="151.8" text-anchor="start" font-family="Arial, sans-serif" font-size="20" fill="#496477" font-weight="400">Đọc mũi tên từ bảng chứa khóa ngoại đến bảng được tham chiếu. Mỗi bảng xuất hiện một lần trong sơ đồ này.</text>
+<polyline points="44,173 1396,173" fill="none" stroke="#CBDAE1" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="44,840 1396,840" fill="none" stroke="#CBDAE1" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="44" y="875.8" text-anchor="start" font-family="Arial, sans-serif" font-size="17" fill="#20435B" font-weight="400">Chi tiết cột và tính bắt buộc ở trang 05–08. Một lượt AI có tối đa một phản hồi. schema_migrations độc lập với dữ liệu nghiệp vụ.</text>
+<text x="1396" y="875.1" text-anchor="end" font-family="Arial, sans-serif" font-size="15" fill="#007866" font-weight="700">LABMATE    /    13</text>
+<rect x="44" y="209" width="234" height="58" rx="9" fill="#DEF3ED" stroke="#007866" stroke-width="1.6"/>
+<text x="161" y="243.8" text-anchor="middle" font-family="Consolas, monospace" font-size="17" fill="#007866" font-weight="700">equipment</text>
+<rect x="324" y="209" width="234" height="58" rx="9" fill="#DEF3ED" stroke="#007866" stroke-width="1.6"/>
+<text x="441" y="243.8" text-anchor="middle" font-family="Consolas, monospace" font-size="17" fill="#007866" font-weight="700">room_equipment</text>
+<rect x="603" y="209" width="234" height="58" rx="9" fill="#F0EAFC" stroke="#6245A5" stroke-width="1.6"/>
+<text x="720" y="243.8" text-anchor="middle" font-family="Consolas, monospace" font-size="17" fill="#6245A5" font-weight="700">ai_feedback</text>
+<rect x="882" y="209" width="234" height="58" rx="9" fill="#F0EAFC" stroke="#6245A5" stroke-width="1.6"/>
+<text x="999" y="243.8" text-anchor="middle" font-family="Consolas, monospace" font-size="17" fill="#6245A5" font-weight="700">ai_turns</text>
+<rect x="1162" y="209" width="234" height="58" rx="9" fill="#F0EAFC" stroke="#6245A5" stroke-width="1.6"/>
+<text x="1279" y="243.8" text-anchor="middle" font-family="Consolas, monospace" font-size="17" fill="#6245A5" font-weight="700">ai_model_versions</text>
+<rect x="44" y="343" width="234" height="58" rx="9" fill="#DEF3ED" stroke="#007866" stroke-width="1.6"/>
+<text x="161" y="377.8" text-anchor="middle" font-family="Consolas, monospace" font-size="17" fill="#007866" font-weight="700">rooms</text>
+<rect x="324" y="343" width="234" height="58" rx="9" fill="#DEF3ED" stroke="#007866" stroke-width="1.6"/>
+<text x="441" y="377.8" text-anchor="middle" font-family="Consolas, monospace" font-size="17" fill="#007866" font-weight="700">room_maintenance</text>
+<rect x="882" y="343" width="234" height="58" rx="9" fill="#F0EAFC" stroke="#6245A5" stroke-width="1.6"/>
+<text x="999" y="377.8" text-anchor="middle" font-family="Consolas, monospace" font-size="17" fill="#6245A5" font-weight="700">ai_conversations</text>
+<rect x="1162" y="343" width="234" height="58" rx="9" fill="#E2EBF0" stroke="#122E48" stroke-width="1.6"/>
+<text x="1279" y="377.8" text-anchor="middle" font-family="Consolas, monospace" font-size="17" fill="#122E48" font-weight="700">schema_migrations</text>
+<rect x="44" y="478" width="234" height="58" rx="9" fill="#FFF0DF" stroke="#A14C16" stroke-width="1.6"/>
+<text x="161" y="512.8" text-anchor="middle" font-family="Consolas, monospace" font-size="17" fill="#A14C16" font-weight="700">bookings</text>
+<rect x="603" y="478" width="234" height="58" rx="9" fill="#E8EFFD" stroke="#2755AF" stroke-width="1.6"/>
+<text x="720" y="512.8" text-anchor="middle" font-family="Consolas, monospace" font-size="17" fill="#2755AF" font-weight="700">users</text>
+<rect x="882" y="478" width="234" height="58" rx="9" fill="#E8EFFD" stroke="#2755AF" stroke-width="1.6"/>
+<text x="999" y="512.8" text-anchor="middle" font-family="Consolas, monospace" font-size="17" fill="#2755AF" font-weight="700">sessions</text>
+<rect x="1162" y="478" width="234" height="58" rx="9" fill="#E8EFFD" stroke="#2755AF" stroke-width="1.6"/>
+<text x="1279" y="512.8" text-anchor="middle" font-family="Consolas, monospace" font-size="17" fill="#2755AF" font-weight="700">password_reset_tokens</text>
+<rect x="44" y="612" width="234" height="58" rx="9" fill="#FFF0DF" stroke="#A14C16" stroke-width="1.6"/>
+<text x="161" y="646.8" text-anchor="middle" font-family="Consolas, monospace" font-size="17" fill="#A14C16" font-weight="700">booking_events</text>
+<rect x="324" y="612" width="234" height="58" rx="9" fill="#FFF0DF" stroke="#A14C16" stroke-width="1.6"/>
+<text x="441" y="646.8" text-anchor="middle" font-family="Consolas, monospace" font-size="17" fill="#A14C16" font-weight="700">notifications</text>
+<rect x="603" y="612" width="234" height="58" rx="9" fill="#FFF0DF" stroke="#A14C16" stroke-width="1.6"/>
+<text x="720" y="646.8" text-anchor="middle" font-family="Consolas, monospace" font-size="17" fill="#A14C16" font-weight="700">audit_logs</text>
+<rect x="882" y="612" width="234" height="58" rx="9" fill="#E8EFFD" stroke="#2755AF" stroke-width="1.6"/>
+<text x="999" y="646.8" text-anchor="middle" font-family="Consolas, monospace" font-size="17" fill="#2755AF" font-weight="700">login_attempts</text>
+<rect x="603" y="749" width="234" height="58" rx="9" fill="#E8EFFD" stroke="#2755AF" stroke-width="1.6"/>
+<text x="720" y="783.8" text-anchor="middle" font-family="Consolas, monospace" font-size="17" fill="#2755AF" font-weight="700">roles</text>
+<rect x="882" y="749" width="234" height="58" rx="9" fill="#E8EFFD" stroke="#2755AF" stroke-width="1.6"/>
+<text x="999" y="783.8" text-anchor="middle" font-family="Consolas, monospace" font-size="17" fill="#2755AF" font-weight="700">role_permissions</text>
+<rect x="1162" y="749" width="234" height="58" rx="9" fill="#E8EFFD" stroke="#2755AF" stroke-width="1.6"/>
+<text x="1279" y="783.8" text-anchor="middle" font-family="Consolas, monospace" font-size="17" fill="#2755AF" font-weight="700">permissions</text>
+<polyline points="324,238 278,238" fill="none" stroke="#007866" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#m007866)"/>
+<polyline points="380,267 380,304 161,304 161,343" fill="none" stroke="#007866" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#m007866)"/>
+<polyline points="324,372 278,372" fill="none" stroke="#007866" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#m007866)"/>
+<polyline points="558,372 659,372 659,478" fill="none" stroke="#007866" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#m007866)"/>
+<polyline points="837,238 882,238" fill="none" stroke="#6245A5" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#m6245A5)"/>
+<polyline points="1116,238 1162,238" fill="none" stroke="#6245A5" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#m6245A5)"/>
+<polyline points="999,267 999,343" fill="none" stroke="#6245A5" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#m6245A5)"/>
+<polyline points="882,372 756,372 756,478" fill="none" stroke="#6245A5" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#m6245A5)"/>
+<polyline points="161,478 161,401" fill="none" stroke="#A14C16" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#mA14C16)"/>
+<polyline points="278,489 603,489" fill="none" stroke="#A14C16" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#mA14C16)"/>
+<polyline points="278,525 603,525" fill="none" stroke="#A14C16" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#mA14C16)"/>
+<polyline points="161,612 161,536" fill="none" stroke="#A14C16" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#mA14C16)"/>
+<polyline points="324,641 278,641" fill="none" stroke="#A14C16" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#mA14C16)"/>
+<polyline points="222,612 222,562 619,562 619,536" fill="none" stroke="#A14C16" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#mA14C16)"/>
+<polyline points="558,641 640,641 640,536" fill="none" stroke="#A14C16" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#mA14C16)"/>
+<polyline points="720,612 720,536" fill="none" stroke="#A14C16" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#mA14C16)"/>
+<rect x="388.4" y="477" width="91.2" height="24" rx="4" fill="#F5F8FA" stroke="none" stroke-width="1.5"/>
+<text x="434" y="494.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#A14C16" font-weight="700">user_id</text>
+<rect x="364.4" y="513" width="139.2" height="24" rx="4" fill="#F5F8FA" stroke="none" stroke-width="1.5"/>
+<text x="434" y="530.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#A14C16" font-weight="700">decided_by ?</text>
+<polyline points="882,507 837,507" fill="none" stroke="#2755AF" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#m2755AF)"/>
+<polyline points="1279,478 1279,441 814,441 814,478" fill="none" stroke="#2755AF" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#m2755AF)"/>
+<polyline points="999,612 999,559 817,559 817,536" fill="none" stroke="#2755AF" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#m2755AF)"/>
+<polyline points="771,536 771,587 860,587 860,714 720,714 720,749" fill="none" stroke="#2755AF" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#m2755AF)"/>
+<polyline points="882,778 837,778" fill="none" stroke="#2755AF" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#m2755AF)"/>
+<polyline points="1116,778 1162,778" fill="none" stroke="#2755AF" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#m2755AF)"/>
+<rect x="44" y="736" width="14" height="14" rx="4" fill="#007866" stroke="none" stroke-width="1.5"/>
+<text x="69" y="748.8" text-anchor="start" font-family="Arial, sans-serif" font-size="17" fill="#007866" font-weight="700">Phòng và thiết bị</text>
+<rect x="307" y="736" width="14" height="14" rx="4" fill="#2755AF" stroke="none" stroke-width="1.5"/>
+<text x="332" y="748.8" text-anchor="start" font-family="Arial, sans-serif" font-size="17" fill="#2755AF" font-weight="700">Danh tính và quyền</text>
+<rect x="44" y="780" width="14" height="14" rx="4" fill="#A14C16" stroke="none" stroke-width="1.5"/>
+<text x="69" y="792.8" text-anchor="start" font-family="Arial, sans-serif" font-size="17" fill="#A14C16" font-weight="700">Đặt phòng và truy vết</text>
+<rect x="307" y="780" width="14" height="14" rx="4" fill="#6245A5" stroke="none" stroke-width="1.5"/>
+<text x="332" y="792.8" text-anchor="start" font-family="Arial, sans-serif" font-size="17" fill="#6245A5" font-weight="700">Trợ lý AI</text>
+</svg>

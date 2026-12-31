@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" width="1440" height="900" viewBox="0 0 1440 900"><title id="title">Vòng đời một đơn đặt phòng</title><desc id="desc">Bốn trạng thái nghiệp vụ và bốn chuyển đổi hợp lệ. Hết giờ không tự chuyển trạng thái của đơn chờ.</desc><defs><marker id="m122E48" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10Z" fill="#122E48"/></marker><marker id="m007866" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10Z" fill="#007866"/></marker><marker id="mAC3647" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10Z" fill="#AC3647"/></marker><marker id="m6245A5" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10Z" fill="#6245A5"/></marker></defs>
+<rect x="0" y="0" width="1440" height="900" rx="0" fill="#F5F8FA" stroke="none" stroke-width="1.5"/>
+<rect x="0" y="0" width="1440" height="8" rx="0" fill="#007866" stroke="none" stroke-width="1.5"/>
+<rect x="44" y="32" width="32" height="32" rx="8" fill="#122E48" stroke="none" stroke-width="1.5"/>
+<rect x="52" y="40" width="5" height="16" rx="2" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<rect x="52" y="52" width="16" height="5" rx="2" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<ellipse cx="65" cy="43" rx="4" ry="4" fill="#37D6B6" stroke="none" stroke-width="0"/>
+<text x="88" y="55.2" text-anchor="start" font-family="Arial, sans-serif" font-size="24" fill="#122E48" font-weight="700">LabMate</text>
+<text x="235" y="53.4" text-anchor="start" font-family="Arial, sans-serif" font-size="16" fill="#007866" font-weight="700">NGHIỆP VỤ  •  UC03–08</text>
+<text x="1394" y="53.4" text-anchor="end" font-family="Arial, sans-serif" font-size="16" fill="#496477" font-weight="700">THIẾT KẾ HỆ THỐNG    /    10</text>
+<text x="44" y="114.6" text-anchor="start" font-family="Arial, sans-serif" font-size="37" fill="#122E48" font-weight="700">Vòng đời một đơn đặt phòng</text>
+<text x="45" y="151.8" text-anchor="start" font-family="Arial, sans-serif" font-size="20" fill="#496477" font-weight="400">Bốn trạng thái nghiệp vụ và bốn chuyển đổi hợp lệ. Hết giờ không tự chuyển trạng thái của đơn chờ.</text>
+<polyline points="44,173 1396,173" fill="none" stroke="#CBDAE1" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="44,840 1396,840" fill="none" stroke="#CBDAE1" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="44" y="875.8" text-anchor="start" font-family="Arial, sans-serif" font-size="17" fill="#20435B" font-weight="400">Không mở lại đơn đã hủy hoặc bị từ chối. Đổi phòng hoặc đổi giờ cần tạo một yêu cầu mới.</text>
+<text x="1396" y="875.1" text-anchor="end" font-family="Arial, sans-serif" font-size="15" fill="#007866" font-weight="700">LABMATE    /    10</text>
+<ellipse cx="72" cy="389" rx="12" ry="12" fill="#122E48" stroke="none" stroke-width="0"/>
+<polyline points="84,389 224,389" fill="none" stroke="#122E48" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#m122E48)"/>
+<rect x="117.8" y="377" width="62.4" height="24" rx="4" fill="#F5F8FA" stroke="none" stroke-width="1.5"/>
+<text x="149" y="394.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#496477" font-weight="700">UC03</text>
+<rect x="224" y="339" width="254" height="100" rx="11" fill="#FFFFFF" stroke="#A14C16" stroke-width="2"/>
+<text x="351" y="383.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#A14C16" font-weight="700">PENDING</text>
+<text x="351" y="406.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#A14C16" font-weight="700">Đang chờ duyệt</text>
+<rect x="685" y="224" width="262" height="100" rx="11" fill="#FFFFFF" stroke="#007866" stroke-width="2"/>
+<text x="816" y="268.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#007866" font-weight="700">APPROVED</text>
+<text x="816" y="291.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#007866" font-weight="700">Đã duyệt</text>
+<rect x="685" y="496" width="262" height="100" rx="11" fill="#FFFFFF" stroke="#AC3647" stroke-width="2"/>
+<text x="816" y="540.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#AC3647" font-weight="700">REJECTED</text>
+<text x="816" y="563.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#AC3647" font-weight="700">Bị từ chối</text>
+<rect x="1126" y="339" width="262" height="100" rx="11" fill="#FFFFFF" stroke="#6245A5" stroke-width="2"/>
+<text x="1257" y="383.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#6245A5" font-weight="700">CANCELLED</text>
+<text x="1257" y="406.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#6245A5" font-weight="700">Đã hủy</text>
+<polyline points="351,339 351,274 685,274" fill="none" stroke="#007866" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#m007866)"/>
+<rect x="445.4" y="262" width="139.2" height="24" rx="4" fill="#F5F8FA" stroke="none" stroke-width="1.5"/>
+<text x="515" y="279.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#007866" font-weight="700">UC07 · Duyệt</text>
+<polyline points="351,439 351,546 685,546" fill="none" stroke="#AC3647" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#mAC3647)"/>
+<rect x="395.4" y="534" width="235.2" height="24" rx="4" fill="#F5F8FA" stroke="none" stroke-width="1.5"/>
+<text x="513" y="551.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#AC3647" font-weight="700">UC08 hoặc UC07 tự động</text>
+<polyline points="947,274 1257,274 1257,339" fill="none" stroke="#6245A5" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#m6245A5)"/>
+<rect x="1001.6" y="262" width="196.79999999999998" height="24" rx="4" fill="#F5F8FA" stroke="none" stroke-width="1.5"/>
+<text x="1100" y="279.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#6245A5" font-weight="700">UC05 · Chủ đơn hủy</text>
+<polyline points="478,389 1126,389" fill="none" stroke="#6245A5" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#m6245A5)"/>
+<rect x="616.2" y="377" width="369.59999999999997" height="24" rx="4" fill="#F5F8FA" stroke="none" stroke-width="1.5"/>
+<text x="801" y="394.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#6245A5" font-weight="700">UC05 · Chủ đơn hủy trước giờ bắt đầu</text>
+<text x="815" y="466.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#AC3647" font-weight="700">Phải lưu lý do</text>
+<text x="1257" y="480.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#6245A5" font-weight="700">Chỉ trước giờ bắt đầu</text>
+<rect x="44" y="698" width="422" height="95" rx="12" fill="#DEF3ED" stroke="none" stroke-width="1.5"/>
+<text x="62" y="729.1" text-anchor="start" font-family="Arial, sans-serif" font-size="18" fill="#007866" font-weight="700">Điều kiện duyệt</text>
+<text x="62" y="756.4" text-anchor="start" font-family="Arial, sans-serif" font-size="16" fill="#20435B" font-weight="400">Quản lý duyệt đơn còn ở tương lai. Đọc lại</text>
+<text x="62" y="778.4" text-anchor="start" font-family="Arial, sans-serif" font-size="16" fill="#20435B" font-weight="400">lịch ngay trong giao dịch ghi.</text>
+<rect x="486" y="698" width="450" height="95" rx="12" fill="#FCE8EB" stroke="none" stroke-width="1.5"/>
+<text x="504" y="729.1" text-anchor="start" font-family="Arial, sans-serif" font-size="18" fill="#AC3647" font-weight="700">Tác động lên đơn khác</text>
+<text x="504" y="756.4" text-anchor="start" font-family="Arial, sans-serif" font-size="16" fill="#20435B" font-weight="400">Khi duyệt, các đơn PENDING giao giờ cùng</text>
+<text x="504" y="778.4" text-anchor="start" font-family="Arial, sans-serif" font-size="16" fill="#20435B" font-weight="400">phòng và ngày chuyển thành REJECTED.</text>
+<rect x="956" y="698" width="440" height="95" rx="12" fill="#F0EAFC" stroke="none" stroke-width="1.5"/>
+<text x="974" y="729.1" text-anchor="start" font-family="Arial, sans-serif" font-size="18" fill="#6245A5" font-weight="700">Hủy sau khi duyệt</text>
+<text x="974" y="756.4" text-anchor="start" font-family="Arial, sans-serif" font-size="16" fill="#20435B" font-weight="400">Giữ người duyệt và thời điểm duyệt. V2 thêm</text>
+<text x="974" y="778.4" text-anchor="start" font-family="Arial, sans-serif" font-size="16" fill="#20435B" font-weight="400">thời điểm hủy để truy vết riêng.</text>
+</svg>

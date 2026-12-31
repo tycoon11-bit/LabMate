@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" width="1440" height="900" viewBox="0 0 1440 900"><title id="title">Từ yêu cầu đặt phòng đến lịch đã duyệt</title><desc id="desc">Kiến trúc đích giữ API làm nơi kiểm tra quyền, thời gian và xung đột cho mọi cách đặt phòng.</desc><defs><marker id="m2755AF" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10Z" fill="#2755AF"/></marker><marker id="m007866" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10Z" fill="#007866"/></marker><marker id="m6245A5" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10Z" fill="#6245A5"/></marker><marker id="m122E48" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10Z" fill="#122E48"/></marker></defs>
+<rect x="0" y="0" width="1440" height="900" rx="0" fill="#F5F8FA" stroke="none" stroke-width="1.5"/>
+<rect x="0" y="0" width="1440" height="8" rx="0" fill="#007866" stroke="none" stroke-width="1.5"/>
+<rect x="44" y="32" width="32" height="32" rx="8" fill="#122E48" stroke="none" stroke-width="1.5"/>
+<rect x="52" y="40" width="5" height="16" rx="2" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<rect x="52" y="52" width="16" height="5" rx="2" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<ellipse cx="65" cy="43" rx="4" ry="4" fill="#37D6B6" stroke="none" stroke-width="0"/>
+<text x="88" y="55.2" text-anchor="start" font-family="Arial, sans-serif" font-size="24" fill="#122E48" font-weight="700">LabMate</text>
+<text x="235" y="53.4" text-anchor="start" font-family="Arial, sans-serif" font-size="16" fill="#007866" font-weight="700">KIẾN TRÚC  •  TỔNG QUAN</text>
+<text x="1394" y="53.4" text-anchor="end" font-family="Arial, sans-serif" font-size="16" fill="#496477" font-weight="700">THIẾT KẾ HỆ THỐNG    /    01</text>
+<text x="44" y="114.6" text-anchor="start" font-family="Arial, sans-serif" font-size="37" fill="#122E48" font-weight="700">Từ yêu cầu đặt phòng đến lịch đã duyệt</text>
+<text x="45" y="151.8" text-anchor="start" font-family="Arial, sans-serif" font-size="20" fill="#496477" font-weight="400">Kiến trúc đích giữ API làm nơi kiểm tra quyền, thời gian và xung đột cho mọi cách đặt phòng.</text>
+<polyline points="44,173 1396,173" fill="none" stroke="#CBDAE1" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="44,840 1396,840" fill="none" stroke="#CBDAE1" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="44" y="875.8" text-anchor="start" font-family="Arial, sans-serif" font-size="17" fill="#20435B" font-weight="400">Cổng 5173, 3001 và 8001 thuộc môi trường local. Việc công khai dịch vụ cần qua bước kiểm tra triển khai.</text>
+<text x="1396" y="875.1" text-anchor="end" font-family="Arial, sans-serif" font-size="15" fill="#007866" font-weight="700">LABMATE    /    01</text>
+<rect x="44" y="200" width="312" height="490" rx="14" fill="#FFFFFF" stroke="#CBDAE1" stroke-width="1.5"/>
+<text x="64" y="232.1" text-anchor="start" font-family="Arial, sans-serif" font-size="15" fill="#122E48" font-weight="700">01    /    GIAO DIỆN</text>
+<rect x="470" y="200" width="465" height="490" rx="14" fill="#FFFFFF" stroke="#CBDAE1" stroke-width="1.5"/>
+<text x="490" y="232.1" text-anchor="start" font-family="Arial, sans-serif" font-size="15" fill="#122E48" font-weight="700">02    /    EXPRESS API     ·     3001</text>
+<rect x="1048" y="200" width="348" height="490" rx="14" fill="#FFFFFF" stroke="#CBDAE1" stroke-width="1.5"/>
+<text x="1068" y="232.1" text-anchor="start" font-family="Arial, sans-serif" font-size="15" fill="#122E48" font-weight="700">03    /    NỘI BỘ</text>
+<rect x="64" y="262" width="272" height="112" rx="12" fill="#FFFFFF" stroke="#CBDAE1" stroke-width="1.5"/>
+<rect x="65" y="273" width="5" height="90" rx="2" fill="#2755AF" stroke="none" stroke-width="1.5"/>
+<text x="85" y="299.1" text-anchor="start" font-family="Arial, sans-serif" font-size="21" fill="#2755AF" font-weight="700">React  ·  5173</text>
+<text x="85" y="327.8" text-anchor="start" font-family="Arial, sans-serif" font-size="17" fill="#496477" font-weight="400">Sinh viên và giảng viên</text>
+<text x="85" y="352.8" text-anchor="start" font-family="Arial, sans-serif" font-size="17" fill="#496477" font-weight="400">Tìm phòng, đặt, theo dõi</text>
+<rect x="64" y="408" width="272" height="112" rx="12" fill="#FFFFFF" stroke="#CBDAE1" stroke-width="1.5"/>
+<rect x="65" y="419" width="5" height="90" rx="2" fill="#2755AF" stroke="none" stroke-width="1.5"/>
+<text x="85" y="445.1" text-anchor="start" font-family="Arial, sans-serif" font-size="21" fill="#2755AF" font-weight="700">Quản lý lab</text>
+<text x="85" y="473.8" text-anchor="start" font-family="Arial, sans-serif" font-size="17" fill="#496477" font-weight="400">Hàng chờ, lịch sử</text>
+<text x="85" y="498.8" text-anchor="start" font-family="Arial, sans-serif" font-size="17" fill="#496477" font-weight="400">Phòng và thống kê *</text>
+<rect x="64" y="554" width="272" height="108" rx="12" fill="#FFFFFF" stroke="#CBDAE1" stroke-width="1.5"/>
+<rect x="65" y="565" width="5" height="86" rx="2" fill="#A14C16" stroke="none" stroke-width="1.5"/>
+<text x="85" y="589.1" text-anchor="start" font-family="Arial, sans-serif" font-size="21" fill="#A14C16" font-weight="700">Quản trị viên *</text>
+<text x="85" y="617.8" text-anchor="start" font-family="Arial, sans-serif" font-size="17" fill="#496477" font-weight="400">Tài khoản, nhật ký</text>
+<text x="85" y="642.8" text-anchor="start" font-family="Arial, sans-serif" font-size="17" fill="#496477" font-weight="400">Phiên bản AI</text>
+<rect x="490" y="262" width="425" height="112" rx="12" fill="#FFFFFF" stroke="#CBDAE1" stroke-width="1.5"/>
+<rect x="491" y="273" width="5" height="90" rx="2" fill="#007866" stroke="none" stroke-width="1.5"/>
+<text x="511" y="299.1" text-anchor="start" font-family="Arial, sans-serif" font-size="21" fill="#007866" font-weight="700">Phiên và quyền    /    M01–04</text>
+<text x="511" y="327.8" text-anchor="start" font-family="Arial, sans-serif" font-size="17" fill="#496477" font-weight="400">Xác thực, kiểm tra vai trò và chủ đơn</text>
+<text x="511" y="352.8" text-anchor="start" font-family="Arial, sans-serif" font-size="17" fill="#496477" font-weight="400">Lọc trường trả về theo người xem</text>
+<rect x="490" y="408" width="425" height="112" rx="12" fill="#FFFFFF" stroke="#CBDAE1" stroke-width="1.5"/>
+<rect x="491" y="419" width="5" height="90" rx="2" fill="#007866" stroke="none" stroke-width="1.5"/>
+<text x="511" y="445.1" text-anchor="start" font-family="Arial, sans-serif" font-size="21" fill="#007866" font-weight="700">Nghiệp vụ    /    M05–10</text>
+<text x="511" y="473.8" text-anchor="start" font-family="Arial, sans-serif" font-size="17" fill="#496477" font-weight="400">Lịch phòng, quyết định, thông báo *</text>
+<text x="511" y="498.8" text-anchor="start" font-family="Arial, sans-serif" font-size="17" fill="#496477" font-weight="400">Ghi thay đổi trong cùng giao dịch</text>
+<rect x="490" y="554" width="425" height="108" rx="12" fill="#FFFFFF" stroke="#CBDAE1" stroke-width="1.5"/>
+<rect x="491" y="565" width="5" height="86" rx="2" fill="#6245A5" stroke="none" stroke-width="1.5"/>
+<text x="511" y="589.1" text-anchor="start" font-family="Arial, sans-serif" font-size="21" fill="#6245A5" font-weight="700">Điều phối AI    /    M11–12</text>
+<text x="511" y="617.8" text-anchor="start" font-family="Arial, sans-serif" font-size="17" fill="#496477" font-weight="400">Kiểm tra JSON, tra lịch thật</text>
+<text x="511" y="642.8" text-anchor="start" font-family="Arial, sans-serif" font-size="17" fill="#496477" font-weight="400">Dự phòng bằng regex hoặc biểu mẫu</text>
+<rect x="1068" y="262" width="308" height="258" rx="12" fill="#FFFFFF" stroke="#CBDAE1" stroke-width="1.5"/>
+<rect x="1069" y="273" width="5" height="236" rx="2" fill="#122E48" stroke="none" stroke-width="1.5"/>
+<text x="1089" y="307.1" text-anchor="start" font-family="Arial, sans-serif" font-size="21" fill="#122E48" font-weight="700">SQLite    /    M13–14</text>
+<text x="1089" y="335.8" text-anchor="start" font-family="Arial, sans-serif" font-size="17" fill="#496477" font-weight="400">Dữ liệu hiện tại có 4 bảng</text>
+<text x="1089" y="360.8" text-anchor="start" font-family="Arial, sans-serif" font-size="17" fill="#496477" font-weight="400">Đề xuất 20 bảng, có lịch sử</text>
+<text x="1089" y="385.8" text-anchor="start" font-family="Arial, sans-serif" font-size="17" fill="#496477" font-weight="400"></text>
+<text x="1089" y="410.8" text-anchor="start" font-family="Arial, sans-serif" font-size="17" fill="#496477" font-weight="400">Khóa ngoại và kiểm tra</text>
+<text x="1089" y="435.8" text-anchor="start" font-family="Arial, sans-serif" font-size="17" fill="#496477" font-weight="400">xung đột trong lúc ghi</text>
+<text x="1089" y="460.8" text-anchor="start" font-family="Arial, sans-serif" font-size="17" fill="#496477" font-weight="400"></text>
+<text x="1089" y="485.8" text-anchor="start" font-family="Arial, sans-serif" font-size="17" fill="#496477" font-weight="400">Demo tách khỏi production</text>
+<rect x="1068" y="554" width="308" height="108" rx="12" fill="#FFFFFF" stroke="#CBDAE1" stroke-width="1.5"/>
+<rect x="1069" y="565" width="5" height="86" rx="2" fill="#6245A5" stroke="none" stroke-width="1.5"/>
+<text x="1089" y="589.1" text-anchor="start" font-family="Arial, sans-serif" font-size="21" fill="#6245A5" font-weight="700">Python  ·  8001</text>
+<text x="1089" y="617.8" text-anchor="start" font-family="Arial, sans-serif" font-size="17" fill="#496477" font-weight="400">Mô hình tùy chọn</text>
+<text x="1089" y="642.8" text-anchor="start" font-family="Arial, sans-serif" font-size="17" fill="#496477" font-weight="400">Chỉ phân tích yêu cầu</text>
+<polyline points="336,318 411,318" fill="none" stroke="#2755AF" stroke-width="2.4" stroke-linejoin="round"/>
+<polyline points="336,464 411,464" fill="none" stroke="#2755AF" stroke-width="2.4" stroke-linejoin="round"/>
+<polyline points="336,608 411,608" fill="none" stroke="#2755AF" stroke-width="2.4" stroke-linejoin="round"/>
+<polyline points="411,608 411,318 490,318" fill="none" stroke="#2755AF" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#m2755AF)"/>
+<polyline points="703,374 703,408" fill="none" stroke="#007866" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#m007866)"/>
+<polyline points="703,554 703,520" fill="none" stroke="#6245A5" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#m6245A5)"/>
+<polyline points="915,318 1068,318" fill="none" stroke="#122E48" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#m122E48)"/>
+<rect x="956" y="306" width="72" height="24" rx="4" fill="#F5F8FA" stroke="none" stroke-width="1.5"/>
+<text x="992" y="323.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#496477" font-weight="700">Phiên</text>
+<polyline points="915,464 1068,464" fill="none" stroke="#122E48" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#m122E48)"/>
+<rect x="936.8" y="452" width="110.39999999999999" height="24" rx="4" fill="#F5F8FA" stroke="none" stroke-width="1.5"/>
+<text x="992" y="469.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#496477" font-weight="700">Đọc / ghi</text>
+<polyline points="915,608 1068,608" fill="none" stroke="#6245A5" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#m6245A5)"/>
+<rect x="941.6" y="596" width="100.8" height="24" rx="4" fill="#F5F8FA" stroke="none" stroke-width="1.5"/>
+<text x="992" y="613.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#6245A5" font-weight="700">Suy luận</text>
+<rect x="44" y="717" width="430" height="95" rx="12" fill="#E8EFFD" stroke="none" stroke-width="1.5"/>
+<text x="62" y="748.1" text-anchor="start" font-family="Arial, sans-serif" font-size="18" fill="#2755AF" font-weight="700">M15–16    /    Vận hành</text>
+<text x="62" y="775.4" text-anchor="start" font-family="Arial, sans-serif" font-size="16" fill="#20435B" font-weight="400">Giám sát, sao lưu, khôi phục thử và triển khai</text>
+<text x="62" y="797.4" text-anchor="start" font-family="Arial, sans-serif" font-size="16" fill="#20435B" font-weight="400">theo môi trường. Đưa HTTPS vào cổng vào.</text>
+<rect x="491" y="717" width="437" height="95" rx="12" fill="#DEF3ED" stroke="none" stroke-width="1.5"/>
+<text x="509" y="748.1" text-anchor="start" font-family="Arial, sans-serif" font-size="18" fill="#007866" font-weight="700">Ranh giới ghi dữ liệu</text>
+<text x="509" y="775.4" text-anchor="start" font-family="Arial, sans-serif" font-size="16" fill="#20435B" font-weight="400">AI không có kết nối DB. Người dùng xác nhận</text>
+<text x="509" y="797.4" text-anchor="start" font-family="Arial, sans-serif" font-size="16" fill="#20435B" font-weight="400">bản nháp trước khi API tạo đơn chờ duyệt.</text>
+<rect x="945" y="717" width="451" height="95" rx="12" fill="#FFF0DF" stroke="none" stroke-width="1.5"/>
+<text x="963" y="748.1" text-anchor="start" font-family="Arial, sans-serif" font-size="18" fill="#A14C16" font-weight="700">* Phạm vi mở rộng</text>
+<text x="963" y="775.4" text-anchor="start" font-family="Arial, sans-serif" font-size="16" fill="#20435B" font-weight="400">Thông báo lưu lâu dài, vai trò ADMIN và trang</text>
+<text x="963" y="797.4" text-anchor="start" font-family="Arial, sans-serif" font-size="16" fill="#20435B" font-weight="400">thống kê thuộc thiết kế đích.</text>
+</svg>

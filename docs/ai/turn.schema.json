@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "LabMate – thay đổi bản nháp sau một lượt hội thoại",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["intent", "set", "require", "suggest", "drop"],
+  "properties": {
+    "intent": { "enum": ["book", "advise", "alternative", "clarify", "other"] },
+    "set": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "day": { "$ref": "#/$defs/day" },
+        "start": { "$ref": "#/$defs/time" },
+        "end": { "$ref": "#/$defs/time" },
+        "duration_min": { "type": "integer", "minimum": 1 },
+        "attendees": { "type": "integer", "minimum": 1 },
+        "purpose": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "room": { "type": "string", "pattern": "^P[1-9][0-9]*$" },
+        "priority": { "enum": ["keep_time", "keep_room", "nearest"] },
+        "lock_time": { "type": "boolean" },
+        "lock_room": { "type": "boolean" },
+        "earliest_start": { "$ref": "#/$defs/bound" },
+        "latest_end": { "$ref": "#/$defs/bound" }
+      },
+      "not": { "required": ["end", "duration_min"] }
+    },
+    "require": { "$ref": "#/$defs/equipment" },
+    "suggest": { "$ref": "#/$defs/equipment" },
+    "drop": { "$ref": "#/$defs/equipment" }
+  },
+  "if": { "properties": { "intent": { "enum": ["clarify", "other"] } } },
+  "then": {
+    "properties": {
+      "set": { "maxProperties": 0 },
+      "require": { "maxItems": 0 },
+      "suggest": { "maxItems": 0 },
+      "drop": { "maxItems": 0 }
+    }
+  },
+  "$defs": {
+    "time": { "type": "string", "pattern": "^([01][0-9]|2[0-3]):[0-5][0-9]$" },
+    "bound": { "oneOf": [{ "$ref": "#/$defs/time" }, { "type": "null" }] },
+    "equipment": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "enum": ["projector", "pc", "gpu", "iot_kit", "tv", "whiteboard"] }
+    },
+    "day": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["type"],
+          "properties": { "type": { "enum": ["today", "tomorrow", "day_after"] } }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["type", "weekday", "next_week"],
+          "properties": {
+            "type": { "const": "weekday" },
+            "weekday": { "type": "integer", "minimum": 2, "maximum": 8 },
+            "next_week": { "type": "boolean" }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["type", "day", "month"],
+          "properties": {
+            "type": { "const": "date" },
+            "day": { "type": "integer", "minimum": 1, "maximum": 31 },
+            "month": { "type": "integer", "minimum": 1, "maximum": 12 }
+          }
+        }
+      ]
+    }
+  }
+}

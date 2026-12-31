@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" width="1440" height="900" viewBox="0 0 1440 900"><title id="title">Gửi một yêu cầu đặt phòng</title><desc id="desc">Ví dụ đặt 10:00–11:00. Lịch đến 10:00 vẫn cho phép đặt. Lịch đã duyệt từ 10:30 đến 11:30 sẽ chặn đơn mới.</desc><defs><marker id="m496477" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10Z" fill="#496477"/></marker><marker id="mAC3647" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10Z" fill="#AC3647"/></marker><marker id="m007866" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10Z" fill="#007866"/></marker><marker id="mA14C16" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10Z" fill="#A14C16"/></marker></defs>
+<rect x="0" y="0" width="1440" height="900" rx="0" fill="#F5F8FA" stroke="none" stroke-width="1.5"/>
+<rect x="0" y="0" width="1440" height="8" rx="0" fill="#007866" stroke="none" stroke-width="1.5"/>
+<rect x="44" y="32" width="32" height="32" rx="8" fill="#122E48" stroke="none" stroke-width="1.5"/>
+<rect x="52" y="40" width="5" height="16" rx="2" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<rect x="52" y="52" width="16" height="5" rx="2" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<ellipse cx="65" cy="43" rx="4" ry="4" fill="#37D6B6" stroke="none" stroke-width="0"/>
+<text x="88" y="55.2" text-anchor="start" font-family="Arial, sans-serif" font-size="24" fill="#122E48" font-weight="700">LabMate</text>
+<text x="235" y="53.4" text-anchor="start" font-family="Arial, sans-serif" font-size="16" fill="#007866" font-weight="700">NGHIỆP VỤ  •  UC03</text>
+<text x="1394" y="53.4" text-anchor="end" font-family="Arial, sans-serif" font-size="16" fill="#496477" font-weight="700">THIẾT KẾ HỆ THỐNG    /    09</text>
+<text x="44" y="114.6" text-anchor="start" font-family="Arial, sans-serif" font-size="37" fill="#122E48" font-weight="700">Gửi một yêu cầu đặt phòng</text>
+<text x="45" y="151.8" text-anchor="start" font-family="Arial, sans-serif" font-size="20" fill="#496477" font-weight="400">Ví dụ đặt 10:00–11:00. Lịch đến 10:00 vẫn cho phép đặt. Lịch đã duyệt từ 10:30 đến 11:30 sẽ chặn đơn mới.</text>
+<polyline points="44,173 1396,173" fill="none" stroke="#CBDAE1" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="44,840 1396,840" fill="none" stroke="#CBDAE1" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="44" y="875.8" text-anchor="start" font-family="Arial, sans-serif" font-size="17" fill="#20435B" font-weight="400">V2 bổ sung trạng thái phòng và bảo trì. Khi có nhiều lỗi đồng thời, service chọn lỗi cụ thể trước khi ghi.</text>
+<text x="1396" y="875.1" text-anchor="end" font-family="Arial, sans-serif" font-size="15" fill="#007866" font-weight="700">LABMATE    /    09</text>
+<ellipse cx="64" cy="291" rx="11" ry="11" fill="#122E48" stroke="none" stroke-width="0"/>
+<polyline points="75,291 114,291" fill="none" stroke="#496477" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#m496477)"/>
+<rect x="114" y="251" width="196" height="80" rx="11" fill="#FFFFFF" stroke="#2755AF" stroke-width="2"/>
+<text x="212" y="285.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#2755AF" font-weight="700">Xác nhận phòng,</text>
+<text x="212" y="308.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#2755AF" font-weight="700">giờ và số người</text>
+<polyline points="310,291 375,291" fill="none" stroke="#496477" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#m496477)"/>
+<polygon points="505,216 635,291 505,366 375,291" fill="#E8EFFD" stroke="#2755AF" stroke-width="2"/>
+<text x="505" y="285.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#2755AF" font-weight="700">Đủ quyền và</text>
+<text x="505" y="307.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#2755AF" font-weight="700">dữ liệu hợp lệ?</text>
+<polyline points="635,291 745,291" fill="none" stroke="#496477" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#m496477)"/>
+<rect x="668.4" y="279" width="43.2" height="24" rx="4" fill="#F5F8FA" stroke="none" stroke-width="1.5"/>
+<text x="690" y="296.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#496477" font-weight="700">Có</text>
+<polygon points="870,216 995,291 870,366 745,291" fill="#E8EFFD" stroke="#2755AF" stroke-width="2"/>
+<text x="870" y="285.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#2755AF" font-weight="700">Trùng giờ cá nhân</text>
+<text x="870" y="307.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#2755AF" font-weight="700">hoặc quá 5 đơn?</text>
+<polyline points="995,291 1110,291" fill="none" stroke="#496477" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#m496477)"/>
+<rect x="1014" y="279" width="72" height="24" rx="4" fill="#F5F8FA" stroke="none" stroke-width="1.5"/>
+<text x="1050" y="296.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#496477" font-weight="700">Không</text>
+<polygon points="1240,216 1370,291 1240,366 1110,291" fill="#E8EFFD" stroke="#2755AF" stroke-width="2"/>
+<text x="1240" y="285.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#2755AF" font-weight="700">Phòng còn</text>
+<text x="1240" y="307.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#2755AF" font-weight="700">nhận đơn?</text>
+<polyline points="505,366 505,439" fill="none" stroke="#AC3647" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#mAC3647)"/>
+<rect x="469" y="386" width="72" height="24" rx="4" fill="#F5F8FA" stroke="none" stroke-width="1.5"/>
+<text x="505" y="403.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#AC3647" font-weight="700">Không</text>
+<rect x="369" y="439" width="272" height="78" rx="11" fill="#FFFFFF" stroke="#AC3647" stroke-width="2"/>
+<text x="505" y="472.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#AC3647" font-weight="700">Yêu cầu đăng nhập</text>
+<text x="505" y="495.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#AC3647" font-weight="700">hoặc sửa dữ liệu</text>
+<polyline points="870,366 870,439" fill="none" stroke="#AC3647" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#mAC3647)"/>
+<rect x="848.4" y="386" width="43.2" height="24" rx="4" fill="#F5F8FA" stroke="none" stroke-width="1.5"/>
+<text x="870" y="403.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#AC3647" font-weight="700">Có</text>
+<rect x="734" y="439" width="272" height="78" rx="11" fill="#FFFFFF" stroke="#AC3647" stroke-width="2"/>
+<text x="870" y="472.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#AC3647" font-weight="700">Trả lỗi lịch cá nhân</text>
+<text x="870" y="495.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#AC3647" font-weight="700">hoặc hạn mức</text>
+<polyline points="1370,291 1389,291 1389,382 1331,382 1331,439" fill="none" stroke="#AC3647" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#mAC3647)"/>
+<rect x="1295" y="399" width="72" height="24" rx="4" fill="#F5F8FA" stroke="none" stroke-width="1.5"/>
+<text x="1331" y="416.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#AC3647" font-weight="700">Không</text>
+<rect x="1123" y="439" width="234" height="78" rx="11" fill="#FFFFFF" stroke="#AC3647" stroke-width="2"/>
+<text x="1240" y="472.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#AC3647" font-weight="700">Báo phòng bận</text>
+<text x="1240" y="495.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#AC3647" font-weight="700">Gợi ý đổi lịch *</text>
+<polyline points="1188,336 1064,432 1064,625 965,625" fill="none" stroke="#007866" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#m007866)"/>
+<rect x="1042.4" y="542" width="43.2" height="24" rx="4" fill="#F5F8FA" stroke="none" stroke-width="1.5"/>
+<text x="1064" y="559.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#007866" font-weight="700">Có</text>
+<polygon points="832,551 965,625 832,699 699,625" fill="#DEF3ED" stroke="#007866" stroke-width="2"/>
+<text x="832" y="619.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#007866" font-weight="700">Có đơn chờ</text>
+<text x="832" y="641.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#007866" font-weight="700">khác trùng giờ?</text>
+<polyline points="699,625 594,625" fill="none" stroke="#A14C16" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#mA14C16)"/>
+<rect x="622.4" y="613" width="43.2" height="24" rx="4" fill="#F5F8FA" stroke="none" stroke-width="1.5"/>
+<text x="644" y="630.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#A14C16" font-weight="700">Có</text>
+<rect x="365" y="589" width="229" height="72" rx="11" fill="#FFFFFF" stroke="#A14C16" stroke-width="2"/>
+<text x="479.5" y="619.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#A14C16" font-weight="700">Kèm cảnh báo</text>
+<text x="479.5" y="642.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#A14C16" font-weight="700">số đơn trùng</text>
+<polyline points="365,625 292,625" fill="none" stroke="#007866" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#m007866)"/>
+<polyline points="832,699 832,779 182,779 182,672" fill="none" stroke="#007866" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#m007866)"/>
+<rect x="564" y="767" width="72" height="24" rx="4" fill="#F5F8FA" stroke="none" stroke-width="1.5"/>
+<text x="600" y="784.4" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#007866" font-weight="700">Không</text>
+<rect x="69" y="578" width="223" height="94" rx="11" fill="#FFFFFF" stroke="#007866" stroke-width="2"/>
+<text x="180.5" y="619.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#007866" font-weight="700">Ghi PENDING</text>
+<text x="180.5" y="642.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#007866" font-weight="700">và trả mã đơn</text>
+<rect x="1098" y="697" width="298" height="95" rx="12" fill="#F0EAFC" stroke="none" stroke-width="1.5"/>
+<text x="1116" y="728.1" text-anchor="start" font-family="Arial, sans-serif" font-size="18" fill="#6245A5" font-weight="700">* UC16 · Đề xuất</text>
+<text x="1116" y="755.4" text-anchor="start" font-family="Arial, sans-serif" font-size="16" fill="#20435B" font-weight="400">Giữ thời lượng và tra lại lịch</text>
+<text x="1116" y="777.4" text-anchor="start" font-family="Arial, sans-serif" font-size="16" fill="#20435B" font-weight="400">trước khi chọn phương án.</text>
+<rect x="45" y="193" width="175" height="30" rx="15" fill="#E8EFFD" stroke="none" stroke-width="1.5"/>
+<text x="132.5" y="213.1" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#2755AF" font-weight="700">NGƯỜI ĐẶT</text>
+<rect x="206" y="193" width="188" height="30" rx="15" fill="#E8EFFD" stroke="none" stroke-width="1.5"/>
+<text x="300" y="213.1" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#2755AF" font-weight="700">KIỂM TRA API</text>
+</svg>

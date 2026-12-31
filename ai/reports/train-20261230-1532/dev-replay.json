@@ -1,0 +1,1130 @@
+{
+  "summary": {
+    "dialogs": 10,
+    "all_correct": 1,
+    "last_correct": 1,
+    "turn_correct": [
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "results": [
+    {
+      "dialog": "ask-9-0",
+      "turns": [
+        {
+          "id": "ask-9-0-1",
+          "input": {
+            "draft": {},
+            "ask": null,
+            "conflict": false,
+            "text": "Cần lab phục vụ làm robot dò đường thứ bảy tuần sau"
+          },
+          "prediction": "{\"intent\":\"book\",\"set\":{\"day\":{\"type\":\"weekday\",\"weekday\":7,\"next_week\":true},\"purpose\":\"phục vụ làm robot dò đường\",\"attendees\":null,\"room\":null,\"priority\":\"keep_room\"},\"require\":[\"iot_kit\"],\"suggest\":[],\"drop\":[]}",
+          "draft": {},
+          "action": "invalid",
+          "correct": false
+        },
+        {
+          "id": "ask-9-0-2",
+          "input": {
+            "draft": {},
+            "ask": null,
+            "conflict": false,
+            "text": "Cho mình từ 15h nha"
+          },
+          "prediction": "{\"intent\":\"book\",\"set\":{\"start\":\"15:00\"},\"require\":[],\"suggest\":[],\"drop\":[]}",
+          "draft": {
+            "start": "15:00"
+          },
+          "action": "review_draft",
+          "correct": false
+        },
+        {
+          "id": "ask-9-0-3",
+          "input": {
+            "draft": {
+              "start": "15:00"
+            },
+            "ask": "day",
+            "conflict": false,
+            "text": "Tổng cộng một giờ"
+          },
+          "prediction": "{\"intent\":\"book\",\"set\":{\"day\":{\"type\":\"weekday\",\"weekday\":2,\"next_week\":false},\"duration_min\":60},\"require\":[],\"suggest\":[\"pc\"],\"drop\":[]}",
+          "draft": {
+            "start": "15:00",
+            "date": "2026-11-09",
+            "end": "16:00",
+            "suggest": [
+              "pc"
+            ]
+          },
+          "action": "review_draft",
+          "correct": false
+        },
+        {
+          "id": "ask-9-0-4",
+          "input": {
+            "draft": {
+              "start": "15:00",
+              "date": "2026-11-09",
+              "end": "16:00",
+              "suggest": [
+                "pc"
+              ]
+            },
+            "ask": "attendees",
+            "conflict": false,
+            "text": "Sĩ số ba mươi nhé"
+          },
+          "prediction": "{\"intent\":\"book\",\"set\":{\"attendees\":30},\"require\":[],\"suggest\":[],\"drop\":[]}",
+          "draft": {
+            "start": "15:00",
+            "date": "2026-11-09",
+            "end": "16:00",
+            "suggest": [
+              "pc"
+            ],
+            "attendees": 30
+          },
+          "action": "review_draft",
+          "correct": false
+        }
+      ],
+      "all_correct": false,
+      "last_correct": false
+    },
+    {
+      "dialog": "ask-9-1",
+      "turns": [
+        {
+          "id": "ask-9-1-1",
+          "input": {
+            "draft": {},
+            "ask": null,
+            "conflict": false,
+            "text": "Cần lab phục vụ trình bày slide dự án thứ tư, chọn P5"
+          },
+          "prediction": "{\"intent\":\"book\",\"set\":{\"day\":{\"type\":\"weekday\",\"weekday\":4,\"next_week\":false},\"purpose\":\"phục vụ trình bày slide dự án\"},\"require\":[\"projector\"],\"suggest\":[],\"drop\":[]}",
+          "draft": {
+            "date": "2026-11-04",
+            "purpose": "phục vụ trình bày slide dự án",
+            "require": [
+              "projector"
+            ]
+          },
+          "action": "review_draft",
+          "correct": false
+        },
+        {
+          "id": "ask-9-1-2",
+          "input": {
+            "draft": {
+              "date": "2026-11-04",
+              "purpose": "phục vụ trình bày slide dự án",
+              "require": [
+                "projector"
+              ]
+            },
+            "ask": "start",
+            "conflict": false,
+            "text": "Cho mình từ 13h30 nha"
+          },
+          "prediction": "{\"intent\":\"book\",\"set\":{\"start\":\"13:30\"},\"require\":[],\"suggest\":[],\"drop\":[]}",
+          "draft": {
+            "date": "2026-11-04",
+            "purpose": "phục vụ trình bày slide dự án",
+            "require": [
+              "projector"
+            ],
+            "start": "13:30"
+          },
+          "action": "review_draft",
+          "correct": false
+        },
+        {
+          "id": "ask-9-1-3",
+          "input": {
+            "draft": {
+              "date": "2026-11-04",
+              "purpose": "phục vụ trình bày slide dự án",
+              "require": [
+                "projector"
+              ],
+              "start": "13:30"
+            },
+            "ask": "duration_min",
+            "conflict": false,
+            "text": "Tổng cộng 120 phút"
+          },
+          "prediction": "{\"intent\":\"book\",\"set\":{\"duration_min\":120},\"require\":[],\"suggest\":[],\"drop\":[]}",
+          "draft": {
+            "date": "2026-11-04",
+            "purpose": "phục vụ trình bày slide dự án",
+            "require": [
+              "projector"
+            ],
+            "start": "13:30",
+            "end": "15:30"
+          },
+          "action": "review_draft",
+          "correct": false
+        },
+        {
+          "id": "ask-9-1-4",
+          "input": {
+            "draft": {
+              "date": "2026-11-04",
+              "purpose": "phục vụ trình bày slide dự án",
+              "require": [
+                "projector"
+              ],
+              "start": "13:30",
+              "end": "15:30"
+            },
+            "ask": "attendees",
+            "conflict": false,
+            "text": "Sĩ số tám nhé, khỏi máy chiếu"
+          },
+          "prediction": "{\"intent\":\"book\",\"set\":{\"attendees\":8},\"require\":[],\"suggest\":[],\"drop\":[\"projector\"]}",
+          "draft": {
+            "date": "2026-11-04",
+            "purpose": "phục vụ trình bày slide dự án",
+            "start": "13:30",
+            "end": "15:30",
+            "attendees": 8,
+            "drop": [
+              "projector"
+            ]
+          },
+          "action": "review_draft",
+          "correct": false
+        }
+      ],
+      "all_correct": false,
+      "last_correct": false
+    },
+    {
+      "dialog": "ask-9-2",
+      "turns": [
+        {
+          "id": "ask-9-2-1",
+          "input": {
+            "draft": {},
+            "ask": null,
+            "conflict": false,
+            "text": "Cần lab phục vụ xem lại video phỏng vấn thứ năm, chọn P5, bắt buộc có tivi"
+          },
+          "prediction": "{\"intent\":\"book\",\"set\":{\"day\":{\"type\":\"weekday\",\"weekday\":5,\"next_week\":false},\"purpose\":\"xem lại video phỏng vấn\"},\"require\":[\"tv\"],\"suggest\":[],\"drop\":[]}",
+          "draft": {
+            "date": "2026-11-05",
+            "purpose": "xem lại video phỏng vấn",
+            "require": [
+              "tv"
+            ]
+          },
+          "action": "review_draft",
+          "correct": false
+        },
+        {
+          "id": "ask-9-2-2",
+          "input": {
+            "draft": {
+              "date": "2026-11-05",
+              "purpose": "xem lại video phỏng vấn",
+              "require": [
+                "tv"
+              ]
+            },
+            "ask": "start",
+            "conflict": false,
+            "text": "Cho mình từ 09h nha"
+          },
+          "prediction": "{\"intent\":\"book\",\"set\":{\"start\":\"09:00\"},\"require\":[],\"suggest\":[],\"drop\":[]}",
+          "draft": {
+            "date": "2026-11-05",
+            "purpose": "xem lại video phỏng vấn",
+            "require": [
+              "tv"
+            ],
+            "start": "09:00"
+          },
+          "action": "review_draft",
+          "correct": false
+        },
+        {
+          "id": "ask-9-2-3",
+          "input": {
+            "draft": {
+              "date": "2026-11-05",
+              "purpose": "xem lại video phỏng vấn",
+              "require": [
+                "tv"
+              ],
+              "start": "09:00"
+            },
+            "ask": "duration_min",
+            "conflict": false,
+            "text": "Tổng cộng 1 tiếng"
+          },
+          "prediction": "{\"intent\":\"book\",\"set\":{\"duration_min\":60},\"require\":[],\"suggest\":[],\"drop\":[]}",
+          "draft": {
+            "date": "2026-11-05",
+            "purpose": "xem lại video phỏng vấn",
+            "require": [
+              "tv"
+            ],
+            "start": "09:00",
+            "end": "10:00"
+          },
+          "action": "review_draft",
+          "correct": false
+        },
+        {
+          "id": "ask-9-2-4",
+          "input": {
+            "draft": {
+              "date": "2026-11-05",
+              "purpose": "xem lại video phỏng vấn",
+              "require": [
+                "tv"
+              ],
+              "start": "09:00",
+              "end": "10:00"
+            },
+            "ask": "attendees",
+            "conflict": false,
+            "text": "Sĩ số 10 nhé"
+          },
+          "prediction": "{\"intent\":\"book\",\"set\":{\"attendees\":10},\"require\":[],\"suggest\":[],\"drop\":[]}",
+          "draft": {
+            "date": "2026-11-05",
+            "purpose": "xem lại video phỏng vấn",
+            "require": [
+              "tv"
+            ],
+            "start": "09:00",
+            "end": "10:00",
+            "attendees": 10
+          },
+          "action": "review_draft",
+          "correct": false
+        }
+      ],
+      "all_correct": false,
+      "last_correct": false
+    },
+    {
+      "dialog": "ask-9-3",
+      "turns": [
+        {
+          "id": "ask-9-3-1",
+          "input": {
+            "draft": {},
+            "ask": null,
+            "conflict": false,
+            "text": "Cần lab phục vụ thi thực hành Python ngày 21/11"
+          },
+          "prediction": "{\"intent\":\"book\",\"set\":{\"day\":{\"type\":\"date\",\"day\":21,\"month\":11},\"purpose\":\"thi thực hành Python\"},\"require\":[],\"suggest\":[\"pc\"],\"drop\":[]}",
+          "draft": {
+            "date": "2026-11-21",
+            "purpose": "thi thực hành Python",
+            "suggest": [
+              "pc"
+            ]
+          },
+          "action": "review_draft",
+          "correct": true
+        },
+        {
+          "id": "ask-9-3-2",
+          "input": {
+            "draft": {
+              "date": "2026-11-21",
+              "purpose": "thi thực hành Python",
+              "suggest": [
+                "pc"
+              ]
+            },
+            "ask": "start",
+            "conflict": false,
+            "text": "Cho mình từ 2 rưỡi chiều nha"
+          },
+          "prediction": "{\"intent\":\"book\",\"set\":{\"start\":\"14:30\"},\"require\":[],\"suggest\":[],\"drop\":[]}",
+          "draft": {
+            "date": "2026-11-21",
+            "purpose": "thi thực hành Python",
+            "suggest": [
+              "pc"
+            ],
+            "start": "14:30"
+          },
+          "action": "review_draft",
+          "correct": true
+        },
+        {
+          "id": "ask-9-3-3",
+          "input": {
+            "draft": {
+              "date": "2026-11-21",
+              "purpose": "thi thực hành Python",
+              "suggest": [
+                "pc"
+              ],
+              "start": "14:30"
+            },
+            "ask": "duration_min",
+            "conflict": false,
+            "text": "Tổng cộng một tiếng rưỡi"
+          },
+          "prediction": "{\"intent\":\"book\",\"set\":{\"duration_min\":90},\"require\":[],\"suggest\":[],\"drop\":[]}",
+          "draft": {
+            "date": "2026-11-21",
+            "purpose": "thi thực hành Python",
+            "suggest": [
+              "pc"
+            ],
+            "start": "14:30",
+            "end": "16:00"
+          },
+          "action": "review_draft",
+          "correct": true
+        },
+        {
+          "id": "ask-9-3-4",
+          "input": {
+            "draft": {
+              "date": "2026-11-21",
+              "purpose": "thi thực hành Python",
+              "suggest": [
+                "pc"
+              ],
+              "start": "14:30",
+              "end": "16:00"
+            },
+            "ask": "attendees",
+            "conflict": false,
+            "text": "Sĩ số 6 nhé, phải có máy tính"
+          },
+          "prediction": "{\"intent\":\"book\",\"set\":{\"attendees\":6},\"require\":[\"pc\"],\"suggest\":[],\"drop\":[]}",
+          "draft": {
+            "date": "2026-11-21",
+            "purpose": "thi thực hành Python",
+            "start": "14:30",
+            "end": "16:00",
+            "attendees": 6,
+            "require": [
+              "pc"
+            ]
+          },
+          "action": "review_draft",
+          "correct": true
+        }
+      ],
+      "all_correct": true,
+      "last_correct": true
+    },
+    {
+      "dialog": "ask-9-4",
+      "turns": [
+        {
+          "id": "ask-9-4-1",
+          "input": {
+            "draft": {},
+            "ask": null,
+            "conflict": false,
+            "text": "can lab phuc vu ve so do luong ngay kia"
+          },
+          "prediction": "{\"intent\":\"advise\",\"set\":{\"day\":{\"type\":\"tomorrow\"},\"purpose\":\"so do luong\"},\"require\":[],\"suggest\":[\"gpu\"],\"drop\":[]}",
+          "draft": {
+            "date": "2026-11-04",
+            "purpose": "so do luong",
+            "suggest": [
+              "gpu"
+            ]
+          },
+          "action": "review_draft",
+          "correct": false
+        },
+        {
+          "id": "ask-9-4-2",
+          "input": {
+            "draft": {
+              "date": "2026-11-04",
+              "purpose": "so do luong",
+              "suggest": [
+                "gpu"
+              ]
+            },
+            "ask": "start",
+            "conflict": false,
+            "text": "cho minh tu 10h30 nha"
+          },
+          "prediction": "{\"intent\":\"book\",\"set\":{\"start\":\"10:30\"},\"require\":[],\"suggest\":[],\"drop\":[]}",
+          "draft": {
+            "date": "2026-11-04",
+            "purpose": "so do luong",
+            "suggest": [
+              "gpu"
+            ],
+            "start": "10:30"
+          },
+          "action": "review_draft",
+          "correct": false
+        },
+        {
+          "id": "ask-9-4-3",
+          "input": {
+            "draft": {
+              "date": "2026-11-04",
+              "purpose": "so do luong",
+              "suggest": [
+                "gpu"
+              ],
+              "start": "10:30"
+            },
+            "ask": "duration_min",
+            "conflict": false,
+            "text": "tong cong 90p"
+          },
+          "prediction": "{\"intent\":\"book\",\"set\":{\"duration_min\":90},\"require\":[],\"suggest\":[],\"drop\":[]}",
+          "draft": {
+            "date": "2026-11-04",
+            "purpose": "so do luong",
+            "suggest": [
+              "gpu"
+            ],
+            "start": "10:30",
+            "end": "12:00"
+          },
+          "action": "review_draft",
+          "correct": false
+        },
+        {
+          "id": "ask-9-4-4",
+          "input": {
+            "draft": {
+              "date": "2026-11-04",
+              "purpose": "so do luong",
+              "suggest": [
+                "gpu"
+              ],
+              "start": "10:30",
+              "end": "12:00"
+            },
+            "ask": "attendees",
+            "conflict": false,
+            "text": "si so 18 nhe"
+          },
+          "prediction": "{\"intent\":\"book\",\"set\":{\"attendees\":18},\"require\":[],\"suggest\":[],\"drop\":[]}",
+          "draft": {
+            "date": "2026-11-04",
+            "purpose": "so do luong",
+            "suggest": [
+              "gpu"
+            ],
+            "start": "10:30",
+            "end": "12:00",
+            "attendees": 18
+          },
+          "action": "review_draft",
+          "correct": false
+        }
+      ],
+      "all_correct": false,
+      "last_correct": false
+    },
+    {
+      "dialog": "edit-3-0",
+      "turns": [
+        {
+          "id": "edit-3-0-1",
+          "input": {
+            "draft": {},
+            "ask": null,
+            "conflict": false,
+            "text": "Lớp 22CT1, hai mươi người, thứ 3 tuần sau 13:00 tới 13:30 để phác thảo kiến trúc hệ thống"
+          },
+          "prediction": "{\"intent\":\"book\",\"set\":{\"day\":{\"type\":\"weekday\",\"weekday\":3,\"next_week\":true},\"attendees\":20,\"purpose\":\"phác thảo kiến trúc hệ thống\",\"start\":\"13:00\"},\"require\":[],\"suggest\":[\"whiteboard\"],\"drop\":[]}",
+          "draft": {
+            "date": "2026-11-10",
+            "attendees": 20,
+            "purpose": "phác thảo kiến trúc hệ thống",
+            "start": "13:00",
+            "suggest": [
+              "whiteboard"
+            ]
+          },
+          "action": "review_draft",
+          "correct": false
+        },
+        {
+          "id": "edit-3-0-2",
+          "input": {
+            "draft": {
+              "date": "2026-11-10",
+              "attendees": 20,
+              "purpose": "phác thảo kiến trúc hệ thống",
+              "start": "13:00",
+              "suggest": [
+                "whiteboard"
+              ]
+            },
+            "ask": "duration_min",
+            "conflict": false,
+            "text": "Ừ"
+          },
+          "prediction": "{\"intent\":\"book\",\"set\":{\"duration_min\":60},\"require\":[],\"suggest\":[],\"drop\":[]}",
+          "draft": {
+            "date": "2026-11-10",
+            "attendees": 20,
+            "purpose": "phác thảo kiến trúc hệ thống",
+            "start": "13:00",
+            "suggest": [
+              "whiteboard"
+            ],
+            "end": "14:00"
+          },
+          "action": "review_draft",
+          "correct": false
+        },
+        {
+          "id": "edit-3-0-3",
+          "input": {
+            "draft": {
+              "date": "2026-11-10",
+              "attendees": 20,
+              "purpose": "phác thảo kiến trúc hệ thống",
+              "start": "13:00",
+              "suggest": [
+                "whiteboard"
+              ],
+              "end": "14:00"
+            },
+            "ask": "confirm:whiteboard",
+            "conflict": false,
+            "text": "Lớp báo lại 14 sinh viên"
+          },
+          "prediction": "{\"intent\":\"book\",\"set\":{},\"require\":[],\"suggest\":[],\"drop\":[\"whiteboard\"]}",
+          "draft": {
+            "date": "2026-11-10",
+            "attendees": 20,
+            "purpose": "phác thảo kiến trúc hệ thống",
+            "start": "13:00",
+            "end": "14:00",
+            "drop": [
+              "whiteboard"
+            ]
+          },
+          "action": "review_draft",
+          "correct": false
+        },
+        {
+          "id": "edit-3-0-4",
+          "input": {
+            "draft": {
+              "date": "2026-11-10",
+              "attendees": 20,
+              "purpose": "phác thảo kiến trúc hệ thống",
+              "start": "13:00",
+              "end": "14:00",
+              "drop": [
+                "whiteboard"
+              ]
+            },
+            "ask": null,
+            "conflict": false,
+            "text": "Học vào tomorrow thay nhé"
+          },
+          "prediction": "{\"intent\":\"book\",\"set\":{\"day\":{\"type\":\"tomorrow\"}},\"require\":[],\"suggest\":[],\"drop\":[]}",
+          "draft": {
+            "date": "2026-11-04",
+            "attendees": 20,
+            "purpose": "phác thảo kiến trúc hệ thống",
+            "start": "13:00",
+            "end": "14:00",
+            "drop": [
+              "whiteboard"
+            ]
+          },
+          "action": "review_draft",
+          "correct": false
+        }
+      ],
+      "all_correct": false,
+      "last_correct": false
+    },
+    {
+      "dialog": "edit-3-1",
+      "turns": [
+        {
+          "id": "edit-3-1-1",
+          "input": {
+            "draft": {},
+            "ask": null,
+            "conflict": false,
+            "text": "Lớp 22CT1, mười hai người, ngày 29/11 09:30 tới 10:30 để trình bày slide dự án"
+          },
+          "prediction": "{\"intent\":\"book\",\"set\":{\"day\":{\"type\":\"date\",\"day\":29,\"month\":11},\"attendees\":12,\"purpose\":\"trình bày slide dự án\"},\"require\":[],\"suggest\":[\"pc\"],\"drop\":[]}",
+          "draft": {
+            "date": "2026-11-29",
+            "attendees": 12,
+            "purpose": "trình bày slide dự án",
+            "suggest": [
+              "pc"
+            ]
+          },
+          "action": "review_draft",
+          "correct": false
+        },
+        {
+          "id": "edit-3-1-2",
+          "input": {
+            "draft": {
+              "date": "2026-11-29",
+              "attendees": 12,
+              "purpose": "trình bày slide dự án",
+              "suggest": [
+                "pc"
+              ]
+            },
+            "ask": "start",
+            "conflict": false,
+            "text": "Dạ thôi"
+          },
+          "prediction": "{\"intent\":\"other\",\"set\":{},\"require\":[],\"suggest\":[],\"drop\":[]}",
+          "draft": {
+            "date": "2026-11-29",
+            "attendees": 12,
+            "purpose": "trình bày slide dự án",
+            "suggest": [
+              "pc"
+            ]
+          },
+          "action": "review_draft",
+          "correct": false
+        },
+        {
+          "id": "edit-3-1-3",
+          "input": {
+            "draft": {
+              "date": "2026-11-29",
+              "attendees": 12,
+              "purpose": "trình bày slide dự án",
+              "suggest": [
+                "pc"
+              ]
+            },
+            "ask": "start",
+            "conflict": false,
+            "text": "Lớp báo lại 24 sinh viên"
+          },
+          "prediction": "{\"intent\":\"book\",\"set\":{\"start\":\"2026-11-29 24:00\"},\"require\":[],\"suggest\":[],\"drop\":[]}",
+          "draft": {
+            "date": "2026-11-29",
+            "attendees": 12,
+            "purpose": "trình bày slide dự án",
+            "suggest": [
+              "pc"
+            ]
+          },
+          "action": "invalid",
+          "correct": false
+        },
+        {
+          "id": "edit-3-1-4",
+          "input": {
+            "draft": {
+              "date": "2026-11-29",
+              "attendees": 12,
+              "purpose": "trình bày slide dự án",
+              "suggest": [
+                "pc"
+              ]
+            },
+            "ask": "start",
+            "conflict": false,
+            "text": "Học vào thứ hai thay nhé"
+          },
+          "prediction": "{\"intent\":\"book\",\"set\":{\"day\":{\"type\":\"weekday\",\"weekday\":2,\"next_week\":false}},\"require\":[],\"suggest\":[],\"drop\":[]}",
+          "draft": {
+            "date": "2026-11-09",
+            "attendees": 12,
+            "purpose": "trình bày slide dự án",
+            "suggest": [
+              "pc"
+            ]
+          },
+          "action": "review_draft",
+          "correct": false
+        }
+      ],
+      "all_correct": false,
+      "last_correct": false
+    },
+    {
+      "dialog": "edit-3-2",
+      "turns": [
+        {
+          "id": "edit-3-2-1",
+          "input": {
+            "draft": {},
+            "ask": null,
+            "conflict": false,
+            "text": "Lớp 22CT1, 18 người, thứ 3 13:30 tới 15:30 để lắp cảm biến ESP32"
+          },
+          "prediction": "{\"intent\":\"book\",\"set\":{\"day\":{\"type\":\"weekday\",\"weekday\":3},\"attendees\":18,\"purpose\":\"lắp cảm biến ESP32\"},\"require\":[],\"suggest\":[\"iot_kit\"],\"drop\":[]}",
+          "draft": {},
+          "action": "invalid",
+          "correct": false
+        },
+        {
+          "id": "edit-3-2-2",
+          "input": {
+            "draft": {},
+            "ask": null,
+            "conflict": false,
+            "text": "Tụi mình tự lo bộ IoT, khỏi cần của phòng"
+          },
+          "prediction": "{\"intent\":\"alternative\",\"set\":{\"lock_room\":true,\"purpose\":\"tự lo bộ IoT\"},\"require\":[],\"suggest\":[],\"drop\":[\"iot_kit\"]}",
+          "draft": {
+            "lock_room": true,
+            "purpose": "tự lo bộ IoT",
+            "drop": [
+              "iot_kit"
+            ]
+          },
+          "action": "review_draft",
+          "correct": false
+        },
+        {
+          "id": "edit-3-2-3",
+          "input": {
+            "draft": {
+              "lock_room": true,
+              "purpose": "tự lo bộ IoT",
+              "drop": [
+                "iot_kit"
+              ]
+            },
+            "ask": "day",
+            "conflict": false,
+            "text": "Lớp báo lại 19 sinh viên"
+          },
+          "prediction": "{\"intent\":\"book\",\"set\":{\"attendees\":19,\"purpose\":\"báo lại\"},\"require\":[],\"suggest\":[\"tv\"],\"drop\":[]}",
+          "draft": {
+            "lock_room": true,
+            "purpose": "báo lại",
+            "attendees": 19,
+            "suggest": [
+              "tv"
+            ]
+          },
+          "action": "review_draft",
+          "correct": false
+        },
+        {
+          "id": "edit-3-2-4",
+          "input": {
+            "draft": {
+              "lock_room": true,
+              "purpose": "báo lại",
+              "attendees": 19,
+              "suggest": [
+                "tv"
+              ]
+            },
+            "ask": "day",
+            "conflict": false,
+            "text": "Học vào ngày 31/11 thay nhé"
+          },
+          "prediction": "{\"intent\":\"book\",\"set\":{\"day\":{\"type\":\"date\",\"day\":31,\"month\":11}},\"require\":[],\"suggest\":[],\"drop\":[]}",
+          "draft": {
+            "lock_room": true,
+            "purpose": "báo lại",
+            "attendees": 19,
+            "suggest": [
+              "tv"
+            ]
+          },
+          "action": "ask_valid_day",
+          "correct": false
+        }
+      ],
+      "all_correct": false,
+      "last_correct": false
+    },
+    {
+      "dialog": "edit-3-3",
+      "turns": [
+        {
+          "id": "edit-3-3-1",
+          "input": {
+            "draft": {},
+            "ask": null,
+            "conflict": false,
+            "text": "Lớp 22CT1, 10 người, ngày kia 14:30 tới 15:30 để thi thực hành Python"
+          },
+          "prediction": "{\"intent\":\"book\",\"set\":{\"day\":{\"type\":\"weekday\",\"weekday\":2,\"next_week\":false},\"start\":\"14:30\",\"end\":\"15:30\",\"attendees\":10,\"purpose\":\"thi thực hành Python\"},\"require\":[],\"suggest\":[\"gpu\"],\"drop\":[]}",
+          "draft": {
+            "date": "2026-11-09",
+            "start": "14:30",
+            "end": "15:30",
+            "attendees": 10,
+            "purpose": "thi thực hành Python",
+            "suggest": [
+              "gpu"
+            ]
+          },
+          "action": "review_draft",
+          "correct": false
+        },
+        {
+          "id": "edit-3-3-2",
+          "input": {
+            "draft": {
+              "date": "2026-11-09",
+              "start": "14:30",
+              "end": "15:30",
+              "attendees": 10,
+              "purpose": "thi thực hành Python",
+              "suggest": [
+                "gpu"
+              ]
+            },
+            "ask": "confirm:gpu",
+            "conflict": false,
+            "text": "Vâng, cho mượn máy tính, thêm cả máy chiếu"
+          },
+          "prediction": "{\"intent\":\"book\",\"set\":{},\"require\":[\"gpu\",\"projector\"],\"suggest\":[],\"drop\":[]}",
+          "draft": {
+            "date": "2026-11-09",
+            "start": "14:30",
+            "end": "15:30",
+            "attendees": 10,
+            "purpose": "thi thực hành Python",
+            "require": [
+              "gpu",
+              "projector"
+            ]
+          },
+          "action": "review_draft",
+          "correct": false
+        },
+        {
+          "id": "edit-3-3-3",
+          "input": {
+            "draft": {
+              "date": "2026-11-09",
+              "start": "14:30",
+              "end": "15:30",
+              "attendees": 10,
+              "purpose": "thi thực hành Python",
+              "require": [
+                "gpu",
+                "projector"
+              ]
+            },
+            "ask": null,
+            "conflict": false,
+            "text": "Lớp báo lại 7 sinh viên"
+          },
+          "prediction": "{\"intent\":\"book\",\"set\":{\"attendees\":7},\"require\":[],\"suggest\":[],\"drop\":[]}",
+          "draft": {
+            "date": "2026-11-09",
+            "start": "14:30",
+            "end": "15:30",
+            "attendees": 7,
+            "purpose": "thi thực hành Python",
+            "require": [
+              "gpu",
+              "projector"
+            ]
+          },
+          "action": "review_draft",
+          "correct": false
+        },
+        {
+          "id": "edit-3-3-4",
+          "input": {
+            "draft": {
+              "date": "2026-11-09",
+              "start": "14:30",
+              "end": "15:30",
+              "attendees": 7,
+              "purpose": "thi thực hành Python",
+              "require": [
+                "gpu",
+                "projector"
+              ]
+            },
+            "ask": null,
+            "conflict": false,
+            "text": "Học vào thứ bảy thay nhé"
+          },
+          "prediction": "{\"intent\":\"book\",\"set\":{\"day\":{\"type\":\"weekday\",\"weekday\":7,\"next_week\":false}},\"require\":[],\"suggest\":[],\"drop\":[]}",
+          "draft": {
+            "date": "2026-11-07",
+            "start": "14:30",
+            "end": "15:30",
+            "attendees": 7,
+            "purpose": "thi thực hành Python",
+            "require": [
+              "gpu",
+              "projector"
+            ]
+          },
+          "action": "review_draft",
+          "correct": false
+        }
+      ],
+      "all_correct": false,
+      "last_correct": false
+    },
+    {
+      "dialog": "edit-3-4",
+      "turns": [
+        {
+          "id": "edit-3-4-1",
+          "input": {
+            "draft": {},
+            "ask": null,
+            "conflict": false,
+            "text": "lop 22ct1, 40 nguoi, thu tu tuan sau 14:00 trong 90p de train cnn phan loai hoa"
+          },
+          "prediction": "{\"intent\":\"book\",\"set\":{\"day\":{\"type\":\"weekday\",\"weekday\":3,\"next_week\":true},\"attendees\":40,\"purpose\":\"train cnn phân loại hoa\",\"duration_min\":90,\"priority\":\"keep_room\"},\"require\":[\"gpu\"],\"suggest\":[\"projector\"],\"drop\":[]}",
+          "draft": {
+            "date": "2026-11-10",
+            "attendees": 40,
+            "purpose": "train cnn phân loại hoa",
+            "duration_min": 90,
+            "priority": "keep_room",
+            "require": [
+              "gpu"
+            ],
+            "suggest": [
+              "projector"
+            ]
+          },
+          "action": "review_draft",
+          "correct": false
+        },
+        {
+          "id": "edit-3-4-2",
+          "input": {
+            "draft": {
+              "date": "2026-11-10",
+              "attendees": 40,
+              "purpose": "train cnn phân loại hoa",
+              "duration_min": 90,
+              "priority": "keep_room",
+              "require": [
+                "gpu"
+              ],
+              "suggest": [
+                "projector"
+              ]
+            },
+            "ask": "start",
+            "conflict": false,
+            "text": "vang, cho muon gpu"
+          },
+          "prediction": "{\"intent\":\"book\",\"set\":{\"start\":\"23:59\"},\"require\":[],\"suggest\":[],\"drop\":[\"gpu\"]}",
+          "draft": {
+            "date": "2026-11-10",
+            "attendees": 40,
+            "purpose": "train cnn phân loại hoa",
+            "duration_min": 90,
+            "priority": "keep_room",
+            "require": [
+              "gpu"
+            ],
+            "suggest": [
+              "projector"
+            ]
+          },
+          "action": "invalid",
+          "correct": false
+        },
+        {
+          "id": "edit-3-4-3",
+          "input": {
+            "draft": {
+              "date": "2026-11-10",
+              "attendees": 40,
+              "purpose": "train cnn phân loại hoa",
+              "duration_min": 90,
+              "priority": "keep_room",
+              "require": [
+                "gpu"
+              ],
+              "suggest": [
+                "projector"
+              ]
+            },
+            "ask": "start",
+            "conflict": false,
+            "text": "lop bao lai 28 sinh vien"
+          },
+          "prediction": "{\"intent\":\"book\",\"set\":{\"attendees\":28},\"require\":[],\"suggest\":[],\"drop\":[]}",
+          "draft": {
+            "date": "2026-11-10",
+            "attendees": 28,
+            "purpose": "train cnn phân loại hoa",
+            "duration_min": 90,
+            "priority": "keep_room",
+            "require": [
+              "gpu"
+            ],
+            "suggest": [
+              "projector"
+            ]
+          },
+          "action": "review_draft",
+          "correct": false
+        },
+        {
+          "id": "edit-3-4-4",
+          "input": {
+            "draft": {
+              "date": "2026-11-10",
+              "attendees": 28,
+              "purpose": "train cnn phân loại hoa",
+              "duration_min": 90,
+              "priority": "keep_room",
+              "require": [
+                "gpu"
+              ],
+              "suggest": [
+                "projector"
+              ]
+            },
+            "ask": "start",
+            "conflict": false,
+            "text": "hoc vao thu nam tuan sau thay nhe"
+          },
+          "prediction": "{\"intent\":\"book\",\"set\":{\"day\":{\"type\":\"weekday\",\"weekday\":5,\"next_week\":true}},\"require\":[],\"suggest\":[],\"drop\":[]}",
+          "draft": {
+            "date": "2026-11-12",
+            "attendees": 28,
+            "purpose": "train cnn phân loại hoa",
+            "duration_min": 90,
+            "priority": "keep_room",
+            "require": [
+              "gpu"
+            ],
+            "suggest": [
+              "projector"
+            ]
+          },
+          "action": "review_draft",
+          "correct": false
+        }
+      ],
+      "all_correct": false,
+      "last_correct": false
+    }
+  ]
+}

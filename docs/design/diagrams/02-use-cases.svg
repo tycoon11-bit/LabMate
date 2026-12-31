@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" width="1440" height="900" viewBox="0 0 1440 900"><title id="title">Đặt phòng và xử lý yêu cầu</title><desc id="desc">Mỗi khung là một góc nhìn của cùng hệ thống. Sinh viên, giảng viên và quản lý đều có các chức năng chung.</desc><defs></defs>
+<rect x="0" y="0" width="1440" height="900" rx="0" fill="#F5F8FA" stroke="none" stroke-width="1.5"/>
+<rect x="0" y="0" width="1440" height="8" rx="0" fill="#007866" stroke="none" stroke-width="1.5"/>
+<rect x="44" y="32" width="32" height="32" rx="8" fill="#122E48" stroke="none" stroke-width="1.5"/>
+<rect x="52" y="40" width="5" height="16" rx="2" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<rect x="52" y="52" width="16" height="5" rx="2" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<ellipse cx="65" cy="43" rx="4" ry="4" fill="#37D6B6" stroke="none" stroke-width="0"/>
+<text x="88" y="55.2" text-anchor="start" font-family="Arial, sans-serif" font-size="24" fill="#122E48" font-weight="700">LabMate</text>
+<text x="235" y="53.4" text-anchor="start" font-family="Arial, sans-serif" font-size="16" fill="#007866" font-weight="700">USE CASE  •  01 / 02</text>
+<text x="1394" y="53.4" text-anchor="end" font-family="Arial, sans-serif" font-size="16" fill="#496477" font-weight="700">THIẾT KẾ HỆ THỐNG    /    02</text>
+<text x="44" y="114.6" text-anchor="start" font-family="Arial, sans-serif" font-size="37" fill="#122E48" font-weight="700">Đặt phòng và xử lý yêu cầu</text>
+<text x="45" y="151.8" text-anchor="start" font-family="Arial, sans-serif" font-size="20" fill="#496477" font-weight="400">Mỗi khung là một góc nhìn của cùng hệ thống. Sinh viên, giảng viên và quản lý đều có các chức năng chung.</text>
+<polyline points="44,173 1396,173" fill="none" stroke="#CBDAE1" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="44,840 1396,840" fill="none" stroke="#CBDAE1" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="44" y="875.8" text-anchor="start" font-family="Arial, sans-serif" font-size="17" fill="#20435B" font-weight="400">Nét liền là chức năng hiện có. Nét đứt màu cam là đề xuất. Đường nối biểu thị quyền tham gia, không biểu thị thứ tự.</text>
+<text x="1396" y="875.1" text-anchor="end" font-family="Arial, sans-serif" font-size="15" fill="#007866" font-weight="700">LABMATE    /    02</text>
+<ellipse cx="99" cy="215" rx="10" ry="10" fill="#FFFFFF" stroke="#2755AF" stroke-width="2.4"/>
+<polyline points="99,225 99,244" fill="none" stroke="#2755AF" stroke-width="2.4" stroke-linejoin="round"/>
+<polyline points="82,232 116,232" fill="none" stroke="#2755AF" stroke-width="2.4" stroke-linejoin="round"/>
+<polyline points="85,258 99,244 113,258" fill="none" stroke="#2755AF" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="138" y="227.1" text-anchor="start" font-family="Arial, sans-serif" font-size="21" fill="#2755AF" font-weight="700">Tài khoản</text>
+<text x="138" y="253.4" text-anchor="start" font-family="Arial, sans-serif" font-size="16" fill="#496477" font-weight="400">Ba vai trò hiện tại</text>
+<rect x="44" y="285" width="440" height="535" rx="16" fill="#FFFFFF" stroke="#CBDAE1" stroke-width="1.5"/>
+<text x="66" y="316.8" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#496477" font-weight="700">LABMATE</text>
+<polyline points="99,258 99,278 60,278 60,739" fill="none" stroke="#2755AF" stroke-width="2.4" stroke-linejoin="round"/>
+<polyline points="60,391 97,391" fill="none" stroke="#2755AF" stroke-width="2.4" stroke-linejoin="round"/>
+<ellipse cx="279.5" cy="391" rx="182.5" ry="38" fill="#E8EFFD" stroke="#2755AF" stroke-width="1.6"/>
+<text x="279.5" y="383.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#2755AF" font-weight="700">UC01</text>
+<text x="279.5" y="408.1" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#122E48" font-weight="700">Đăng nhập và đăng xuất</text>
+<polyline points="60,507 97,507" fill="none" stroke="#2755AF" stroke-width="2.4" stroke-linejoin="round"/>
+<ellipse cx="279.5" cy="507" rx="182.5" ry="38" fill="#E8EFFD" stroke="#2755AF" stroke-width="1.6"/>
+<text x="279.5" y="499.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#2755AF" font-weight="700">UC12</text>
+<text x="279.5" y="524.1" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#122E48" font-weight="700">Đổi mật khẩu</text>
+<polyline points="60,623 97,623" fill="none" stroke="#2755AF" stroke-width="2.4" stroke-linejoin="round"/>
+<ellipse cx="279.5" cy="623" rx="182.5" ry="38" fill="#E8EFFD" stroke="#2755AF" stroke-width="1.6"/>
+<text x="279.5" y="615.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#2755AF" font-weight="700">UC02</text>
+<text x="279.5" y="640.1" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#122E48" font-weight="700">Xem lịch phòng</text>
+<polyline points="60,739 97,739" fill="none" stroke="#2755AF" stroke-width="2.4" stroke-linejoin="round"/>
+<ellipse cx="279.5" cy="739" rx="182.5" ry="38" fill="#FFF0DF" stroke="#A14C16" stroke-width="1.6" stroke-dasharray="7 6"/>
+<text x="279.5" y="731.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#A14C16" font-weight="700">UC24</text>
+<text x="279.5" y="756.1" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#122E48" font-weight="700">Khôi phục mật khẩu</text>
+<ellipse cx="555" cy="215" rx="10" ry="10" fill="#FFFFFF" stroke="#007866" stroke-width="2.4"/>
+<polyline points="555,225 555,244" fill="none" stroke="#007866" stroke-width="2.4" stroke-linejoin="round"/>
+<polyline points="538,232 572,232" fill="none" stroke="#007866" stroke-width="2.4" stroke-linejoin="round"/>
+<polyline points="541,258 555,244 569,258" fill="none" stroke="#007866" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="594" y="227.1" text-anchor="start" font-family="Arial, sans-serif" font-size="21" fill="#007866" font-weight="700">Người đặt</text>
+<text x="594" y="253.4" text-anchor="start" font-family="Arial, sans-serif" font-size="16" fill="#496477" font-weight="400">Sinh viên hoặc giảng viên</text>
+<rect x="500" y="285" width="440" height="535" rx="16" fill="#FFFFFF" stroke="#CBDAE1" stroke-width="1.5"/>
+<text x="522" y="316.8" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#496477" font-weight="700">LABMATE</text>
+<polyline points="555,258 555,278 516,278 516,751" fill="none" stroke="#007866" stroke-width="2.4" stroke-linejoin="round"/>
+<polyline points="516,375 553,375" fill="none" stroke="#007866" stroke-width="2.4" stroke-linejoin="round"/>
+<ellipse cx="735.5" cy="375" rx="182.5" ry="38" fill="#DEF3ED" stroke="#007866" stroke-width="1.6"/>
+<text x="735.5" y="367.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#007866" font-weight="700">UC09</text>
+<text x="735.5" y="392.1" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#122E48" font-weight="700">Gợi ý theo bộ lọc</text>
+<polyline points="516,469 553,469" fill="none" stroke="#007866" stroke-width="2.4" stroke-linejoin="round"/>
+<ellipse cx="735.5" cy="469" rx="182.5" ry="38" fill="#DEF3ED" stroke="#007866" stroke-width="1.6"/>
+<text x="735.5" y="461.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#007866" font-weight="700">UC10</text>
+<text x="735.5" y="486.1" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#122E48" font-weight="700">Nhập yêu cầu bằng câu chữ</text>
+<polyline points="516,563 553,563" fill="none" stroke="#007866" stroke-width="2.4" stroke-linejoin="round"/>
+<ellipse cx="735.5" cy="563" rx="182.5" ry="38" fill="#DEF3ED" stroke="#007866" stroke-width="1.6"/>
+<text x="735.5" y="555.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#007866" font-weight="700">UC03</text>
+<text x="735.5" y="580.1" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#122E48" font-weight="700">Gửi đơn đặt phòng</text>
+<polyline points="516,657 553,657" fill="none" stroke="#007866" stroke-width="2.4" stroke-linejoin="round"/>
+<ellipse cx="735.5" cy="657" rx="182.5" ry="38" fill="#DEF3ED" stroke="#007866" stroke-width="1.6"/>
+<text x="735.5" y="649.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#007866" font-weight="700">UC04</text>
+<text x="735.5" y="674.1" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#122E48" font-weight="700">Xem đơn của tôi</text>
+<polyline points="516,751 553,751" fill="none" stroke="#007866" stroke-width="2.4" stroke-linejoin="round"/>
+<ellipse cx="735.5" cy="751" rx="182.5" ry="38" fill="#DEF3ED" stroke="#007866" stroke-width="1.6"/>
+<text x="735.5" y="743.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#007866" font-weight="700">UC05</text>
+<text x="735.5" y="768.1" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#122E48" font-weight="700">Hủy đơn của tôi</text>
+<ellipse cx="1011" cy="215" rx="10" ry="10" fill="#FFFFFF" stroke="#6245A5" stroke-width="2.4"/>
+<polyline points="1011,225 1011,244" fill="none" stroke="#6245A5" stroke-width="2.4" stroke-linejoin="round"/>
+<polyline points="994,232 1028,232" fill="none" stroke="#6245A5" stroke-width="2.4" stroke-linejoin="round"/>
+<polyline points="997,258 1011,244 1025,258" fill="none" stroke="#6245A5" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="1050" y="227.1" text-anchor="start" font-family="Arial, sans-serif" font-size="21" fill="#6245A5" font-weight="700">Quản lý lab</text>
+<text x="1050" y="253.4" text-anchor="start" font-family="Arial, sans-serif" font-size="16" fill="#496477" font-weight="400">MANAGER</text>
+<rect x="956" y="285" width="440" height="535" rx="16" fill="#FFFFFF" stroke="#CBDAE1" stroke-width="1.5"/>
+<text x="978" y="316.8" text-anchor="start" font-family="Arial, sans-serif" font-size="14" fill="#496477" font-weight="700">LABMATE</text>
+<polyline points="1011,258 1011,278 972,278 972,739" fill="none" stroke="#6245A5" stroke-width="2.4" stroke-linejoin="round"/>
+<polyline points="972,391 1009,391" fill="none" stroke="#6245A5" stroke-width="2.4" stroke-linejoin="round"/>
+<ellipse cx="1191.5" cy="391" rx="182.5" ry="38" fill="#F0EAFC" stroke="#6245A5" stroke-width="1.6"/>
+<text x="1191.5" y="383.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#6245A5" font-weight="700">UC06</text>
+<text x="1191.5" y="408.1" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#122E48" font-weight="700">Xem hàng chờ</text>
+<polyline points="972,507 1009,507" fill="none" stroke="#6245A5" stroke-width="2.4" stroke-linejoin="round"/>
+<ellipse cx="1191.5" cy="507" rx="182.5" ry="38" fill="#F0EAFC" stroke="#6245A5" stroke-width="1.6"/>
+<text x="1191.5" y="499.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#6245A5" font-weight="700">UC07</text>
+<text x="1191.5" y="524.1" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#122E48" font-weight="700">Duyệt và xử lý đơn trùng</text>
+<polyline points="972,623 1009,623" fill="none" stroke="#6245A5" stroke-width="2.4" stroke-linejoin="round"/>
+<ellipse cx="1191.5" cy="623" rx="182.5" ry="38" fill="#F0EAFC" stroke="#6245A5" stroke-width="1.6"/>
+<text x="1191.5" y="615.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#6245A5" font-weight="700">UC08</text>
+<text x="1191.5" y="640.1" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#122E48" font-weight="700">Từ chối có lý do</text>
+<polyline points="972,739 1009,739" fill="none" stroke="#6245A5" stroke-width="2.4" stroke-linejoin="round"/>
+<ellipse cx="1191.5" cy="739" rx="182.5" ry="38" fill="#F0EAFC" stroke="#6245A5" stroke-width="1.6"/>
+<text x="1191.5" y="731.8" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#6245A5" font-weight="700">UC11</text>
+<text x="1191.5" y="756.1" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#122E48" font-weight="700">Tra lịch sử quyết định</text>
+</svg>

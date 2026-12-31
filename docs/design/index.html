@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LabMate · Hồ sơ thiết kế</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.55 Arial,sans-serif;color:#16354b;background:#e7edf1}
+a{color:inherit;text-underline-offset:.2em}
+nav{position:sticky;top:0;z-index:1;background:#122e48;color:#fff;display:flex;align-items:center;gap:20px;padding:12px 4vw}
+nav a{font-size:15px;white-space:nowrap}
+nav strong{font-size:21px;margin-right:auto}
+select{max-width:47vw;border:1px solid #6c889e;border-radius:6px;font:inherit;background:#183c59;color:white;padding:7px}
+main{width:min(96vw,1440px);margin:0 auto 6vh}
+header{padding:28px 0 0}
+h1{letter-spacing:-.04em;margin:4px 0 10px;font-size:clamp(28px,4vw,46px);line-height:1.2}
+p{max-width:850px;margin:0 0 12px}
+header a{font-weight:bold;margin-right:20px;color:#00695d}
+article{margin-top:28px;scroll-margin-top:90px}
+img{display:block;width:100%;height:auto;box-shadow:0 4px 18px #122e4814;border-radius:8px}
+article>a{display:block}
+@media(max-width:780px){nav{flex-wrap:wrap;gap:8px 16px}select{order:3;max-width:100%;width:100%}article{scroll-margin-top:124px}}
+@page{size:1440px 900px;margin:0}
+@media print{nav,header{display:none}body,main{background:#fff;margin:0;width:1440px}article{width:1440px;height:900px;margin:0;break-inside:avoid;break-after:page}article:last-child{break-after:auto}img{box-shadow:none;border-radius:0}article>a{display:contents}}
+</style>
+</head>
+<body>
+<nav aria-label="Chuyển sơ đồ"><strong>LabMate</strong>
+<select aria-label="Chọn sơ đồ" onchange="if(this.value) location.hash=this.value">
+<option value="top">Mục lục · 13 sơ đồ</option>
+<option value="p01">01 · Từ yêu cầu đặt phòng đến lịch đã duyệt</option>
+<option value="p02">02 · Đặt phòng và xử lý yêu cầu</option>
+<option value="p03">03 · Mở rộng cho trợ lý AI và quản trị</option>
+<option value="p04">04 · V1  /  Bốn bảng đang phục vụ ứng dụng</option>
+<option value="p05">05 · V2  /  Tài khoản, phiên và quyền</option>
+<option value="p06">06 · V2  /  Phòng, thiết bị và đơn đặt</option>
+<option value="p07">07 · V2  /  Sự kiện, thông báo và truy vết</option>
+<option value="p08">08 · V2  /  Hội thoại, phiên bản AI và schema</option>
+<option value="p09">09 · Gửi một yêu cầu đặt phòng</option>
+<option value="p10">10 · Vòng đời một đơn đặt phòng</option>
+<option value="p11">11 · Duyệt đơn trong một giao dịch</option>
+<option value="p12">12 · Trợ lý AI chuyển yêu cầu thành bản nháp</option>
+<option value="p13">13 · V2  /  Toàn cảnh 20 bảng dữ liệu</option>
+</select>
+<a href="LabMate.pdf">Bản PDF</a><a href="LabMate.drawio" download>Tải draw.io</a>
+</nav>
+<main>
+<header id="top"><h1>Thiết kế hệ thống đặt phòng lab</h1>
+<p>Trang 02–04 mô tả các ca sử dụng và dữ liệu đang có, kèm ký hiệu cho phần mở rộng. Trang 05–08 và 13 mô tả cơ sở dữ liệu V2 đề xuất. Chọn một hình để xem riêng và phóng to.</p>
+<a href="#p13">Tổng quan 20 bảng</a><a href="USE_CASES.md">26 use case</a><a href="DATABASE.md">Thiết kế dữ liệu</a><a href="DICTIONARY.md">Từ điển cột</a>
+</header>
+<article id="p01"><a href="diagrams/01-architecture.svg"><img src="diagrams/01-architecture.svg" width="1440" height="900" alt="01 · Từ yêu cầu đặt phòng đến lịch đã duyệt. Kiến trúc đích giữ API làm nơi kiểm tra quyền, thời gian và xung đột cho mọi cách đặt phòng."></a></article>
+<article id="p02"><a href="diagrams/02-use-cases.svg"><img src="diagrams/02-use-cases.svg" width="1440" height="900" alt="02 · Đặt phòng và xử lý yêu cầu. Mỗi khung là một góc nhìn của cùng hệ thống. Sinh viên, giảng viên và quản lý đều có các chức năng chung."></a></article>
+<article id="p03"><a href="diagrams/03-extensions.svg"><img src="diagrams/03-extensions.svg" width="1440" height="900" alt="03 · Mở rộng cho trợ lý AI và quản trị. ADMIN là vai trò đề xuất riêng. Người vận hành có quyền dùng công cụ triển khai theo phân công."></a></article>
+<article id="p04"><a href="diagrams/04-erd-current.svg"><img src="diagrams/04-erd-current.svg" width="1440" height="900" alt="04 · V1  /  Bốn bảng đang phục vụ ứng dụng. Một đơn thuộc một người đặt và một phòng. Người ra quyết định là liên kết thứ hai đến bảng users."></a></article>
+<article id="p05"><a href="diagrams/05-erd-identity.svg"><img src="diagrams/05-erd-identity.svg" width="1440" height="900" alt="05 · V2  /  Tài khoản, phiên và quyền. Mỗi người dùng có một vai trò. Bảng nối cho phép mỗi vai trò nhận nhiều quyền và một quyền thuộc nhiều vai trò."></a></article>
+<article id="p06"><a href="diagrams/06-erd-booking.svg"><img src="diagrams/06-erd-booking.svg" width="1440" height="900" alt="06 · V2  /  Phòng, thiết bị và đơn đặt. Thiết bị được chuẩn hóa qua khóa ghép. Một khoảng bảo trì chặn cả yêu cầu mới và quyết định duyệt."></a></article>
+<article id="p07"><a href="diagrams/07-erd-history.svg"><img src="diagrams/07-erd-history.svg" width="1440" height="900" alt="07 · V2  /  Sự kiện, thông báo và truy vết. Sự kiện ghi lại các lần chuyển trạng thái. Nhật ký vận hành liên kết nhiều thao tác bằng cùng một request_id."></a></article>
+<article id="p08"><a href="diagrams/08-erd-ai.svg"><img src="diagrams/08-erd-ai.svg" width="1440" height="900" alt="08 · V2  /  Hội thoại, phiên bản AI và schema. Mỗi lượt ghi nguồn xử lý, ý định và độ trễ. Thiết kế này không lưu câu chat thô, mật khẩu hay nội dung bản nháp."></a></article>
+<article id="p09"><a href="diagrams/09-activity.svg"><img src="diagrams/09-activity.svg" width="1440" height="900" alt="09 · Gửi một yêu cầu đặt phòng. Ví dụ đặt 10:00–11:00. Lịch đến 10:00 vẫn cho phép đặt. Lịch đã duyệt từ 10:30 đến 11:30 sẽ chặn đơn mới."></a></article>
+<article id="p10"><a href="diagrams/10-states.svg"><img src="diagrams/10-states.svg" width="1440" height="900" alt="10 · Vòng đời một đơn đặt phòng. Bốn trạng thái nghiệp vụ và bốn chuyển đổi hợp lệ. Hết giờ không tự chuyển trạng thái của đơn chờ."></a></article>
+<article id="p11"><a href="diagrams/11-sequence-approval.svg"><img src="diagrams/11-sequence-approval.svg" width="1440" height="900" alt="11 · Duyệt đơn trong một giao dịch. Thiết kế V2 dùng trigger để cập nhật các đơn trùng và tạo thông báo. Chỉ báo thành công sau khi COMMIT."></a></article>
+<article id="p12"><a href="diagrams/12-sequence-ai.svg"><img src="diagrams/12-sequence-ai.svg" width="1440" height="900" alt="12 · Trợ lý AI chuyển yêu cầu thành bản nháp. Ví dụ “Chiều mai họp nhóm 8 người, cần máy chiếu”. Trợ lý hỏi lại khung giờ trước khi tìm phòng."></a></article>
+<article id="p13"><a href="diagrams/13-erd-overview.svg"><img src="diagrams/13-erd-overview.svg" width="1440" height="900" alt="13 · V2  /  Toàn cảnh 20 bảng dữ liệu. Đọc mũi tên từ bảng chứa khóa ngoại đến bảng được tham chiếu. Mỗi bảng xuất hiện một lần trong sơ đồ này."></a></article>
+</main>
+<script>
+const menu=document.querySelector('select')
+function sync(){menu.value=location.hash.slice(1)||'top'}
+window.addEventListener('hashchange',sync)
+sync()
+</script>
+</body>
+</html>

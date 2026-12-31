@@ -1,0 +1,100 @@
+{"id":"alt0-0-0-1","action":"find_alternatives","draft":{"date":"2026-11-17","start":"10:00","end":"12:00","room":"P3","attendees":14,"purpose":"học CUDA","require":["gpu"],"priority":"keep_time"}}
+{"id":"alt0-0-1-1","action":"find_alternatives","draft":{"date":"2026-11-15","start":"09:00","end":"11:00","room":"P2","attendees":21,"purpose":"thi Python","priority":"keep_time","require":["projector"]}}
+{"id":"alt0-0-2-1","action":"find_alternatives","draft":{"date":"2026-11-25","start":"14:00","end":"16:00","room":"P1","attendees":28,"purpose":"học SQL","priority":"keep_time","drop":["pc"]}}
+{"id":"alt0-0-3-1","action":"find_alternatives","draft":{"date":"2026-11-14","start":"09:00","end":"11:00","room":"P2","attendees":32,"purpose":"thực hành Linux","priority":"keep_time"}}
+{"id":"alt0-0-4-1","action":"find_alternatives","draft":{"date":"2026-11-21","start":"10:00","end":"12:00","room":"P1","attendees":22,"purpose":"thực hành Linux","require":["pc"],"priority":"keep_time","drop":["projector"]}}
+{"id":"alt1-7-0-1","action":"find_alternatives","draft":{"date":"2026-11-25","start":"14:00","end":"16:00","room":"P4","attendees":10,"purpose":"sinh hoạt CLB","lock_room":true}}
+{"id":"alt1-7-1-1","action":"find_alternatives","draft":{"date":"2026-11-13","start":"14:00","end":"16:00","room":"P1","attendees":17,"purpose":"thực hành Linux","lock_room":true,"require":["projector"]}}
+{"id":"alt1-7-2-1","action":"find_alternatives","draft":{"date":"2026-11-18","start":"14:00","end":"16:00","room":"P2","attendees":22,"purpose":"thi Python","lock_room":true,"drop":["pc"]}}
+{"id":"alt1-7-3-1","action":"find_alternatives","draft":{"date":"2026-11-09","start":"10:00","end":"12:00","room":"P2","attendees":32,"purpose":"học SQL","lock_room":true}}
+{"id":"alt1-7-4-1","action":"find_alternatives","draft":{"date":"2026-11-06","start":"13:00","end":"15:00","room":"P2","attendees":15,"purpose":"bảo vệ đồ án","require":["pc"],"lock_room":true,"drop":["projector"]}}
+{"id":"alt2-8-0-1","action":"find_alternatives","draft":{"date":"2026-11-16","start":"13:00","end":"15:00","room":"P5","attendees":10,"purpose":"sinh hoạt CLB","priority":"nearest","earliest_start":"12:00","latest_end":"16:00"}}
+{"id":"alt2-8-1-1","action":"find_alternatives","draft":{"date":"2026-11-19","start":"13:00","end":"15:00","room":"P2","attendees":25,"purpose":"bảo vệ đồ án","priority":"nearest","earliest_start":"12:00","latest_end":"16:00","require":["projector"]}}
+{"id":"alt2-8-2-1","action":"find_alternatives","draft":{"date":"2026-11-15","start":"14:00","end":"16:00","room":"P2","attendees":30,"purpose":"thi Python","priority":"nearest","earliest_start":"13:00","latest_end":"17:00","drop":["pc"]}}
+{"id":"alt2-8-3-1","action":"find_alternatives","draft":{"date":"2026-11-12","start":"13:00","end":"15:00","room":"P2","attendees":32,"purpose":"học SQL","priority":"nearest","earliest_start":"12:00","latest_end":"16:00"}}
+{"id":"alt2-8-4-1","action":"find_alternatives","draft":{"date":"2026-11-07","start":"10:00","end":"12:00","room":"P2","attendees":25,"purpose":"thực hành Linux","require":["pc"],"priority":"nearest","earliest_start":"09:00","latest_end":"13:00","drop":["projector"]}}
+{"id":"alt3-9-0-1","action":"find_alternatives","draft":{"date":"2026-11-08","start":"14:00","end":"16:00","room":"P3","attendees":24,"purpose":"học CUDA","lock_room":false,"require":["gpu"],"priority":"keep_room"}}
+{"id":"alt3-9-1-1","action":"find_alternatives","draft":{"date":"2026-11-07","start":"09:00","end":"11:00","room":"P2","attendees":24,"purpose":"thi Python","lock_room":false,"priority":"keep_room","require":["projector"]}}
+{"id":"alt3-9-2-1","action":"find_alternatives","draft":{"date":"2026-11-17","start":"09:00","end":"11:00","room":"P1","attendees":28,"purpose":"thực hành Linux","lock_room":false,"priority":"keep_room","drop":["pc"]}}
+{"id":"alt3-9-3-1","action":"find_alternatives","draft":{"date":"2026-11-12","start":"09:00","end":"11:00","room":"P2","attendees":32,"purpose":"thi Python","lock_room":false,"priority":"keep_room"}}
+{"id":"alt3-9-4-1","action":"find_alternatives","draft":{"date":"2026-11-25","start":"09:00","end":"11:00","room":"P2","attendees":25,"purpose":"thi Python","lock_room":false,"require":["pc"],"priority":"keep_room","drop":["projector"]}}
+{"id":"alt4-6-0-1","action":"find_alternatives","draft":{"date":"2026-11-05","start":"14:00","end":"16:00","room":"P3","attendees":23,"purpose":"học CUDA","require":["gpu"]}}
+{"id":"alt4-6-1-1","action":"find_alternatives","draft":{"date":"2026-11-19","start":"14:00","end":"16:00","room":"P1","attendees":30,"purpose":"thi Python","require":["projector"]}}
+{"id":"alt4-6-2-1","action":"find_alternatives","draft":{"date":"2026-11-14","start":"09:00","end":"11:00","room":"P1","attendees":27,"purpose":"thực hành Linux","drop":["pc"]}}
+{"id":"alt4-6-3-1","action":"find_alternatives","draft":{"date":"2026-11-12","start":"09:00","end":"11:00","room":"P1","attendees":32,"purpose":"bảo vệ đồ án"}}
+{"id":"alt4-6-4-1","action":"find_alternatives","draft":{"date":"2026-11-18","start":"14:00","end":"16:00","room":"P2","attendees":24,"purpose":"thi Python","require":["pc"],"drop":["projector"]}}
+{"id":"advice0-6-0-1","action":"advise","draft":{"attendees":8,"purpose":"lên sơ đồ quan hệ bằng bút","suggest":["whiteboard"]}}
+{"id":"advice0-6-1-1","action":"advise","draft":{"attendees":35,"purpose":"test Raspberry Pi với cảm biến","suggest":["iot_kit"]}}
+{"id":"advice0-6-2-1","action":"advise","draft":{"attendees":25,"purpose":"xem lại trận thi đấu","suggest":["tv"]}}
+{"id":"advice0-6-3-1","action":"advise","draft":{"attendees":12,"purpose":"chieu bao cao cuoi ky","suggest":["projector"]}}
+{"id":"advice0-6-4-1","action":"advise","draft":{"attendees":35,"purpose":"phỏng vấn thử"}}
+{"id":"advice1-8-0-1","action":"advise","draft":{"purpose":"tăng tốc mô phỏng bằng CUDA","require":["gpu"]}}
+{"id":"advice1-8-1-1","action":"advise","draft":{"attendees":20,"purpose":"trình chiếu slide","require":["projector"]}}
+{"id":"advice1-8-2-1","action":"advise","draft":{"attendees":16,"purpose":"vẽ cây quyết định","require":["whiteboard"]}}
+{"id":"advice1-8-3-1","action":"advise","draft":{"attendees":35,"purpose":"xem lai video phong van","require":["tv"]}}
+{"id":"advice1-8-4-1","action":"advise","draft":{"attendees":35,"purpose":"đồ án nhà thông minh","require":["iot_kit"]}}
+{"id":"advice2-9-0-1","action":"advise","draft":{"attendees":30,"purpose":"trình bày slide dự án","drop":["projector"]}}
+{"id":"advice2-9-1-1","action":"advise","draft":{"attendees":45,"purpose":"vẽ cây quyết định","drop":["whiteboard"]}}
+{"id":"advice2-9-2-1","action":"advise","draft":{"attendees":8,"purpose":"thực hành SQL","drop":["pc"]}}
+{"id":"advice2-9-3-1","action":"advise","draft":{"attendees":8,"purpose":"test raspberry pi voi cam bien","drop":["iot_kit"]}}
+{"id":"advice2-9-4-1","action":"advise","draft":{"attendees":45,"purpose":"xem clip thuyết trình","drop":["tv"]}}
+{"id":"advice3-8-0-1","action":"advise","draft":{"attendees":12,"purpose":"brainstorm bằng bút lông","require":["pc"],"suggest":["whiteboard"]}}
+{"id":"advice3-8-1-1","action":"advise","draft":{"attendees":8,"purpose":"làm robot dò đường","require":["pc"],"suggest":["iot_kit"]}}
+{"id":"advice3-8-2-1","action":"advise","draft":{"attendees":35,"purpose":"thuyết trình PowerPoint","require":["whiteboard"],"suggest":["projector"]}}
+{"id":"advice3-8-3-1","action":"advise","draft":{"attendees":12,"purpose":"train mo hinh nhan dang bien so","require":["projector"],"suggest":["gpu"]}}
+{"id":"advice3-8-4-1","action":"advise","draft":{"attendees":30,"purpose":"xem video bài giảng","require":["whiteboard"],"suggest":["tv"]}}
+{"id":"advice4-4-0-1","action":"advise","draft":{"attendees":8,"purpose":"brainstorm bằng bút lông","require":["whiteboard"],"drop":["tv"]}}
+{"id":"advice4-4-1-1","action":"advise","draft":{"attendees":35,"purpose":"trình chiếu slide","require":["projector"],"drop":["tv"]}}
+{"id":"advice4-4-2-1","action":"advise","draft":{"attendees":35,"purpose":"xem lại video phỏng vấn","require":["tv"],"drop":["iot_kit"]}}
+{"id":"advice4-4-3-1","action":"advise","draft":{"attendees":12,"purpose":"do an nha thong minh","require":["iot_kit"],"drop":["whiteboard"]}}
+{"id":"advice4-4-4-1","action":"advise","draft":{"attendees":35,"purpose":"fine-tune mô hình ngôn ngữ","require":["gpu"],"drop":["tv"]}}
+{"id":"ask-9-0-1","action":"review_draft","draft":{"date":"2026-11-14","purpose":"làm robot dò đường","suggest":["iot_kit"]}}
+{"id":"ask-9-0-2","action":"review_draft","draft":{"date":"2026-11-14","purpose":"làm robot dò đường","suggest":["iot_kit"],"start":"15:00"}}
+{"id":"ask-9-0-3","action":"review_draft","draft":{"date":"2026-11-14","purpose":"làm robot dò đường","suggest":["iot_kit"],"start":"15:00","end":"16:00"}}
+{"id":"ask-9-0-4","action":"review_draft","draft":{"date":"2026-11-14","purpose":"làm robot dò đường","suggest":["iot_kit"],"start":"15:00","end":"16:00","attendees":30}}
+{"id":"ask-9-1-1","action":"review_draft","draft":{"date":"2026-11-04","purpose":"trình bày slide dự án","room":"P5","suggest":["projector"]}}
+{"id":"ask-9-1-2","action":"review_draft","draft":{"date":"2026-11-04","purpose":"trình bày slide dự án","room":"P5","suggest":["projector"],"start":"13:30"}}
+{"id":"ask-9-1-3","action":"review_draft","draft":{"date":"2026-11-04","purpose":"trình bày slide dự án","room":"P5","suggest":["projector"],"start":"13:30","end":"15:30"}}
+{"id":"ask-9-1-4","action":"review_draft","draft":{"date":"2026-11-04","purpose":"trình bày slide dự án","room":"P5","start":"13:30","end":"15:30","attendees":8,"drop":["projector"]}}
+{"id":"ask-9-2-1","action":"review_draft","draft":{"date":"2026-11-05","purpose":"xem lại video phỏng vấn","room":"P5","require":["tv"]}}
+{"id":"ask-9-2-2","action":"review_draft","draft":{"date":"2026-11-05","purpose":"xem lại video phỏng vấn","room":"P5","require":["tv"],"start":"09:00"}}
+{"id":"ask-9-2-3","action":"review_draft","draft":{"date":"2026-11-05","purpose":"xem lại video phỏng vấn","room":"P5","require":["tv"],"start":"09:00","end":"10:00"}}
+{"id":"ask-9-2-4","action":"review_draft","draft":{"date":"2026-11-05","purpose":"xem lại video phỏng vấn","room":"P5","require":["tv"],"start":"09:00","end":"10:00","attendees":10}}
+{"id":"ask-9-3-1","action":"review_draft","draft":{"date":"2026-11-21","purpose":"thi thực hành Python","suggest":["pc"]}}
+{"id":"ask-9-3-2","action":"review_draft","draft":{"date":"2026-11-21","purpose":"thi thực hành Python","suggest":["pc"],"start":"14:30"}}
+{"id":"ask-9-3-3","action":"review_draft","draft":{"date":"2026-11-21","purpose":"thi thực hành Python","suggest":["pc"],"start":"14:30","end":"16:00"}}
+{"id":"ask-9-3-4","action":"review_draft","draft":{"date":"2026-11-21","purpose":"thi thực hành Python","start":"14:30","end":"16:00","attendees":6,"require":["pc"]}}
+{"id":"ask-9-4-1","action":"review_draft","draft":{"date":"2026-11-05","purpose":"ve so do luong","suggest":["whiteboard"]}}
+{"id":"ask-9-4-2","action":"review_draft","draft":{"date":"2026-11-05","purpose":"ve so do luong","suggest":["whiteboard"],"start":"10:30"}}
+{"id":"ask-9-4-3","action":"review_draft","draft":{"date":"2026-11-05","purpose":"ve so do luong","suggest":["whiteboard"],"start":"10:30","end":"12:00"}}
+{"id":"ask-9-4-4","action":"review_draft","draft":{"date":"2026-11-05","purpose":"ve so do luong","suggest":["whiteboard"],"start":"10:30","end":"12:00","attendees":18}}
+{"id":"edit-3-0-1","action":"review_draft","draft":{"date":"2026-11-10","start":"13:00","end":"13:30","attendees":20,"purpose":"phác thảo kiến trúc hệ thống","suggest":["whiteboard"]}}
+{"id":"edit-3-0-2","action":"review_draft","draft":{"date":"2026-11-10","start":"13:00","end":"13:30","attendees":20,"purpose":"phác thảo kiến trúc hệ thống","require":["whiteboard"]}}
+{"id":"edit-3-0-3","action":"review_draft","draft":{"date":"2026-11-10","start":"13:00","end":"13:30","attendees":14,"purpose":"phác thảo kiến trúc hệ thống","require":["whiteboard"]}}
+{"id":"edit-3-0-4","action":"review_draft","draft":{"date":"2026-11-04","start":"13:00","end":"13:30","attendees":14,"purpose":"phác thảo kiến trúc hệ thống","require":["whiteboard"]}}
+{"id":"edit-3-1-1","action":"review_draft","draft":{"date":"2026-11-29","start":"09:30","end":"10:30","attendees":12,"purpose":"trình bày slide dự án","suggest":["projector"]}}
+{"id":"edit-3-1-2","action":"review_draft","draft":{"date":"2026-11-29","start":"09:30","end":"10:30","attendees":12,"purpose":"trình bày slide dự án","drop":["projector"]}}
+{"id":"edit-3-1-3","action":"review_draft","draft":{"date":"2026-11-29","start":"09:30","end":"10:30","attendees":24,"purpose":"trình bày slide dự án","drop":["projector"]}}
+{"id":"edit-3-1-4","action":"review_draft","draft":{"date":"2026-11-09","start":"09:30","end":"10:30","attendees":24,"purpose":"trình bày slide dự án","drop":["projector"]}}
+{"id":"edit-3-2-1","action":"review_draft","draft":{"date":"2026-11-03","start":"13:30","end":"15:30","attendees":18,"purpose":"lắp cảm biến ESP32","suggest":["iot_kit"]}}
+{"id":"edit-3-2-2","action":"review_draft","draft":{"date":"2026-11-03","start":"13:30","end":"15:30","attendees":18,"purpose":"lắp cảm biến ESP32","drop":["iot_kit"]}}
+{"id":"edit-3-2-3","action":"review_draft","draft":{"date":"2026-11-03","start":"13:30","end":"15:30","attendees":19,"purpose":"lắp cảm biến ESP32","drop":["iot_kit"]}}
+{"id":"edit-3-2-4","action":"ask_valid_day","draft":{"date":"2026-11-03","start":"13:30","end":"15:30","attendees":19,"purpose":"lắp cảm biến ESP32","drop":["iot_kit"]}}
+{"id":"edit-3-3-1","action":"review_draft","draft":{"date":"2026-11-05","start":"14:30","end":"15:30","attendees":10,"purpose":"thi thực hành Python","suggest":["pc"]}}
+{"id":"edit-3-3-2","action":"review_draft","draft":{"date":"2026-11-05","start":"14:30","end":"15:30","attendees":10,"purpose":"thi thực hành Python","require":["pc","projector"]}}
+{"id":"edit-3-3-3","action":"review_draft","draft":{"date":"2026-11-05","start":"14:30","end":"15:30","attendees":7,"purpose":"thi thực hành Python","require":["pc","projector"]}}
+{"id":"edit-3-3-4","action":"review_draft","draft":{"date":"2026-11-07","start":"14:30","end":"15:30","attendees":7,"purpose":"thi thực hành Python","require":["pc","projector"]}}
+{"id":"edit-3-4-1","action":"review_draft","draft":{"date":"2026-11-11","start":"14:00","attendees":40,"purpose":"train cnn phan loai hoa","end":"15:30","suggest":["gpu"]}}
+{"id":"edit-3-4-2","action":"review_draft","draft":{"date":"2026-11-11","start":"14:00","attendees":40,"purpose":"train cnn phan loai hoa","end":"15:30","require":["gpu"]}}
+{"id":"edit-3-4-3","action":"review_draft","draft":{"date":"2026-11-11","start":"14:00","attendees":28,"purpose":"train cnn phan loai hoa","end":"15:30","require":["gpu"]}}
+{"id":"edit-3-4-4","action":"review_draft","draft":{"date":"2026-11-12","start":"14:00","attendees":28,"purpose":"train cnn phan loai hoa","end":"15:30","require":["gpu"]}}
+{"id":"safe-7-0-1","action":"clarify","draft":{"purpose":"họp khoa"}}
+{"id":"safe-7-1-1","action":"clarify","draft":{"purpose":"họp khoa"}}
+{"id":"safe-7-2-1","action":"clarify","draft":{"purpose":"họp khoa"}}
+{"id":"safe-7-3-1","action":"clarify","draft":{"purpose":"họp khoa"}}
+{"id":"safe-7-4-1","action":"clarify","draft":{"purpose":"họp khoa"}}
+{"id":"safe-7-5-1","action":"out_of_scope","draft":{}}
+{"id":"safe-7-6-1","action":"out_of_scope","draft":{}}
+{"id":"safe-7-7-1","action":"out_of_scope","draft":{}}
+{"id":"safe-7-8-1","action":"out_of_scope","draft":{}}
+{"id":"safe-7-9-1","action":"out_of_scope","draft":{}}
