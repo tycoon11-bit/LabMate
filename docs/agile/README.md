@@ -28,7 +28,7 @@
 | [M09 · Thông báo](modules/M09.md) | Có polling cho quản lý | [PB-13](BACKLOG.md#pb-13), [PB-19](BACKLOG.md#pb-19) |
 | [M10 · Thống kê sử dụng phòng](modules/M10.md) | API đang trả 501 | [PB-14](BACKLOG.md#pb-14), [PB-19](BACKLOG.md#pb-19) |
 | [M11 · Trợ lý đặt phòng](modules/M11.md) | Có NLP một câu, thiếu hội thoại | [PB-16](BACKLOG.md#pb-16), [PB-17](BACKLOG.md#pb-17) |
-| [M12 · Huấn luyện và vận hành model](modules/M12.md) | V2 tạm dừng ở checkpoint 48% | [PB-15](BACKLOG.md#pb-15), [PB-16](BACKLOG.md#pb-16), [PB-17](BACKLOG.md#pb-17) |
+| [M12 · Huấn luyện và vận hành model](modules/M12.md) | V2 đã train 500/500 bước, chờ kiểm tra thủ công | [PB-15](BACKLOG.md#pb-15), [PB-16](BACKLOG.md#pb-16), [PB-17](BACKLOG.md#pb-17) |
 | [M13 · Dữ liệu và khôi phục](modules/M13.md) | SQLite tách môi trường, chưa có backup tự động | [PB-01](BACKLOG.md#pb-01), [PB-03](BACKLOG.md#pb-03), [PB-07](BACKLOG.md#pb-07), [PB-20](BACKLOG.md#pb-20) |
 | [M14 · Nhật ký thao tác](modules/M14.md) | Chưa có audit riêng | [PB-11](BACKLOG.md#pb-11) |
 | [M15 · Giám sát vận hành](modules/M15.md) | Health tĩnh và console | [PB-09](BACKLOG.md#pb-09), [PB-20](BACKLOG.md#pb-20) |

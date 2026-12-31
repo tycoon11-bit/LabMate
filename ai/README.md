@@ -40,13 +40,17 @@ Chế độ này giữ các mốc trung gian trong `step-050/`, `step-100/`… v
 
 ## Dữ liệu booking-v2 và cách huấn luyện tiếp
 
-### Tiếp tục phiên V2 tạm dừng tối 30/12/2026
+### V2 hoàn tất ngày 31/12/2026 · Chờ kiểm tra thủ công
 
-Lúc dừng, nhật ký đã ghi đến bước 243/500. Checkpoint `latest.pt` lưu đủ trọng số, trạng thái AdamW và bộ sinh số ngẫu nhiên tại bước 240/500 (48%). Khi chạy tiếp, ba bước 241–243 sẽ được tính lại. Đọc trường `step` ở dòng cuối của `steps.jsonl` để theo dõi tiến độ vì nhật ký sẽ có các số bước lặp. Dùng lệnh sau từ thư mục gốc để tiếp tục đúng phiên và giữ chế độ hoãn đánh giá.
+Đã huấn luyện đủ 500 bước trên 2.000 mẫu qua 2 epoch. Phiên tiếp tục từ checkpoint 240 và tính lại các bước 241–243. Đã đối chiếu 144 tensor của adapter trong `final/` với checkpoint 500. `summary.json` ghi `evaluation=deferred`. Chưa có điểm dev hoặc test cho V2.
+
+Trên laptop đã huấn luyện, mở PowerShell ở gốc dự án và chọn đúng thư mục phiên. Máy khác cần có trọng số gốc và adapter cục bộ.
 
 ```powershell
-& 'D:\migra-ai\venv\Scripts\python.exe' -B -u ai/train.py train --dataset booking-v2 --init-run "D:\migra-ai\runs\labmate-v1\train-20261230-1532" --no-eval --epochs 2 --resume "D:\migra-ai\runs\labmate-v2\train-20261230-1643"
+.\ai\preview.bat "D:\migra-ai\runs\labmate-v2\train-20261230-1643"
 ```
+
+Dùng `/trung` để giả lập xung đột, `/moi` để đặt lại bản nháp và `/thoat` để kết thúc. Công cụ xem thử không truy vấn lịch thật hoặc gửi đơn.
 
 ### Thành phần dữ liệu
 

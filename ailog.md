@@ -1,5 +1,18 @@
 # LabMate — Nhật ký phát triển
 
+## 31/12/2026 · Hoàn tất huấn luyện AI V2
+
+**500/500 bước, 2 epoch trên 2.000 mẫu.** Đã tiếp tục từ checkpoint 240 với `--no-eval`. Máy lưu bản cuối lúc 09:25 giờ Việt Nam. Tổng thời gian tính toán 260 bước lần này khoảng 19 phút 46 giây. Ba bước 241–243 được tính lại nên `steps.jsonl` có 503 dòng cho 500 số bước riêng biệt.
+
+- [Hướng dẫn xem thử](ai/README.md) · Chạy `.\ai\preview.bat "D:\migra-ai\runs\labmate-v2\train-20261230-1643"` từ gốc dự án.
+- Đã kiểm tra manifest, prompt, schema, mã băm adapter V1 và cấu hình LoRA rank 8. Cả 144 tensor của `final/adapter_model.safetensors` có giá trị hữu hạn và khớp với `latest.pt` bước 500. Đỉnh bộ nhớ PyTorch cấp phát là 3.842 MiB.
+- SHA-256 của tệp 7.391.728 byte là `1e62856ab74b154f1fe468884f892cbf4f1241351effb476a22f33b4b810394c`.
+- PB-15 chờ người dùng kiểm tra thủ công. Chưa đánh giá V2 trên dev hoặc test, chưa nạp vào web và chưa triển khai Voice Chat.
+
+## 31/12/2026 · Đồng bộ GitHub
+
+Đã đẩy [mã nguồn và README tiếng Anh](https://github.com/tycoon11-bit/LabMate/commit/5d0eed4413a981f85ccfcdec15f681510a281972) lên `labmate/main`. Nhánh cục bộ `labmate-main` theo dõi repo mới. Giữ nguyên `origin` và nhánh `main` cũ. Loại trừ DB, checkpoint, tệp môi trường và hai tệp RAR ngoài dự án. Trước khi đẩy đã kiểm tra 87 test backend, build client, quét tài khoản mẫu trong bản build và kiểm thử SQL V2. Vite cảnh báo kích thước gói JavaScript vượt 500 kB.
+
 ## 30/12/2026 · Thiết kế lại database, use case và sơ đồ
 
 Đã bổ sung [hồ sơ thiết kế V2](docs/design/README.md) cho 16 module. Có [26 use case và 10 kịch bản nghiệm thu](docs/design/USE_CASES.md), [13 sơ đồ PDF](docs/design/LabMate.pdf), [draw.io](docs/design/LabMate.drawio), SVG, [từ điển 106 cột](docs/design/DICTIONARY.md) và [phương án chuyển đổi](docs/design/DATABASE.md). Phân biệt schema 4 bảng đang chạy với phương án 20 bảng, 22 khóa ngoại.
@@ -34,7 +47,9 @@ Chạy `node docs/design/database/verify.mjs` đạt 5 nhóm kiểm thử trong 
 
 **AI V2 đang tạm dừng ở checkpoint 240/500 bước (48%).** Web đã build và chạy kiểm thử trên máy cá nhân. Chưa triển khai lên Internet.
 
-### Tiếp tục huấn luyện V2
+### Hướng dẫn tại thời điểm tạm dừng ngày 30/12
+
+> Phiên này đã hoàn tất ngày 31/12. Lệnh resume dưới đây được giữ để đối chiếu lịch sử.
 
 - Nhật ký `steps.jsonl` ghi đến bước 243. Checkpoint `latest.pt` đã được kiểm tra, lưu đến bước 240. Khi tiếp tục, chương trình sẽ tính lại các bước 241–243.
 - Còn 260 bước, ước tính khoảng 18 phút chạy GPU theo tốc độ đã đo. Thời gian thực tế phụ thuộc vào tải máy.
